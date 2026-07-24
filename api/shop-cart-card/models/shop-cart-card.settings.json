@@ -1,0 +1,28 @@
+{
+  "kind": "collectionType",
+  "collectionName": "shop_cart_cards",
+  "info": {
+    "name": "Shop Cart Card"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "count": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "card": {
+      "model": "gift-card",
+      "required": true
+    },
+    "shopCart": {
+      "via": "cards",
+      "model": "shop-cart",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_main_phone_numbers",
+  "info": {
+    "name": "Phone Number",
+    "icon": "phone-alt",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "string",
+      "required": true
+    },
+    "type": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

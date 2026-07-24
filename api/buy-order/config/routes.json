@@ -1,0 +1,60 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/buy-orders",
+      "handler": "buy-order.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/buy-orders/count",
+      "handler": "buy-order.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/buy-orders/:id",
+      "handler": "buy-order.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/buy-orders",
+      "handler": "buy-order.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/buy-orders/:id",
+      "handler": "buy-order.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/buy-orders/:id",
+      "handler": "buy-order.delete",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/buy-orders/accept/:id",
+      "handler": "buy-order.accept",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

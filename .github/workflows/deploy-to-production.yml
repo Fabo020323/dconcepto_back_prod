@@ -1,0 +1,51 @@
+name: Deploy to production CapRover
+
+on:
+    push:
+        branches: ["production"]
+    workflow_dispatch:
+    workflow_run:
+         workflows:
+             - Update Production
+         types:
+             - completed
+jobs:
+    deploy:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Check out repository
+              uses: actions/checkout@v4
+
+            - name: Create .env file from secrets
+              run: |
+                  echo "HOST"=0.0.0.0 >> .env
+                  echo "PORT"=8082 >> .env
+                  echo "ADMIN_JWT_SECRET"=${{ secrets.ADMIN_JWT_SECRET_PROD }} >> .env
+                  echo "JWT_SECRET"=${{ secrets.JWT_SECRET_PROD }} >> .env
+                  echo "DATABASE_USERNAME"=${{ secrets.DATABASE_USERNAME_PROD }} >> .env
+                  echo "DATABASE_PASSWORD"=${{ secrets.DATABASE_PASSWORD_PROD }} >> .env
+                  echo "DATABASE_URL"=${{ secrets.DATABASE_URL_PROD }} >> .env
+                  echo "CLOUDINARY_KEY"=${{ secrets.CLOUDINARY_KEY_PROD }} >> .env
+                  echo "CLOUDINARY_SECRET"=${{ secrets.CLOUDINARY_SECRET_PROD }} >> .env
+                  echo "STRIPE_SK"=${{ secrets.STRIPE_SK_PROD }} >> .env
+                  echo "EMAIL_USER"=${{ secrets.EMAIL_USER_PROD }} >> .env
+                  echo "EMAIL_PASS"=${{ secrets.EMAIL_PASS_PROD }} >> .env
+
+                  echo "DATABASE_HOST=${{ vars.DATABASE_HOST_PROD }}" >> .env
+                  echo "DATABASE_PORT=${{ vars.DATABASE_PORT_PROD }}" >> .env
+                  echo "DATABASE_NAME=${{ vars.DATABASE_NAME_PROD }}" >> .env
+                  echo "DATABASE_SSL=${{ vars.DATABASE_SSL_PROD }}" >> .env
+                  echo "DATABASE_SCHEMA=${{ vars.DATABASE_SCHEMA_PROD }}" >> .env
+                  echo "DATABASE_SSL_SELF=${{ vars.DATABASE_SSL_SELF_PROD }}" >> .env
+                  echo "CLOUDINARY_NAME=${{ vars.CLOUDINARY_NAME_PROD }}" >> .env
+
+            - name: Create deploy.tar for CapRover
+              run: tar --exclude='.git' --exclude='.github' --exclude='node_modules' --exclude='deploy.tar' -cvf deploy.tar .
+
+            - name: Deploy to CapRover
+              uses: caprover/deploy-from-github@v1.1.2
+              with:
+                  server: "${{ secrets.CAP_ROVER_SERVER_PROD }}"
+                  app: "${{ secrets.APP_NAME_PROD }}"
+                  token: "${{ secrets.APP_TOKEN_CAP_ROVER_PROD }}"

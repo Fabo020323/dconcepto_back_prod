@@ -1,0 +1,73 @@
+{
+  "kind": "collectionType",
+  "collectionName": "kitchen_appointments",
+  "info": {
+    "name": "KitchenAppointment",
+    "description": "Cita asociada a un proyecto de cocina"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "kitchen_project": {
+      "unique": true,
+      "model": "kitchen-project"
+    },
+    "project_name": {
+      "type": "string"
+    },
+    "project_summary_snapshot": {
+      "type": "json"
+    },
+    "external_client_name": {
+      "type": "string"
+    },
+    "external_client_email": {
+      "type": "email"
+    },
+    "external_client_phone": {
+      "type": "string"
+    },
+    "origin": {
+      "type": "enumeration",
+      "enum": [
+        "frontend_wizard",
+        "backoffice",
+        "legacy"
+      ],
+      "default": "frontend_wizard"
+    },
+    "origin_meta": {
+      "type": "json"
+    },
+    "requested_by_id": {
+      "type": "integer"
+    },
+    "day": {
+      "type": "date",
+      "required": true
+    },
+    "start_time": {
+      "type": "string",
+      "required": true
+    },
+    "duration_minutes": {
+      "type": "integer",
+      "required": true,
+      "default": 60,
+      "min": 1
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": [
+        "cancelado"
+      ],
+      "required": false
+    },
+    "additional_note": {
+      "type": "text"
+    }
+  }
+}

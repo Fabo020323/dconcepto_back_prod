@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Factura de proyecto de cocina</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                line-height: 1.6;
+                background-color: #f4f4f4;
+                margin: 0;
+                padding: 20px;
+                color: #1f2937;
+            }
+            .email-container {
+                background-color: #ffffff;
+                padding: 30px;
+                border-radius: 8px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                max-width: 600px;
+                margin: auto;
+            }
+            .header {
+                text-align: center;
+                padding-bottom: 20px;
+                border-bottom: 2px solid #f9c62d;
+                margin-bottom: 24px;
+            }
+            .header h1 { color: #1f2937; font-size: 22px; margin: 0; }
+            .section-title { font-size: 16px; font-weight: bold; margin: 18px 0 6px; color: #374151; }
+            .field { margin-bottom: 8px; }
+            .label { font-weight: 600; color: #6b7280; font-size: 13px; }
+            .value { font-size: 15px; color: #1f2937; }
+            .invoice-btn {
+                display: inline-block;
+                margin-top: 20px;
+                padding: 12px 28px;
+                background-color: #f9c62d;
+                color: #1f1f1f;
+                text-decoration: none;
+                border-radius: 6px;
+                font-weight: 700;
+                font-size: 15px;
+            }
+            .footer { margin-top: 30px; font-size: 12px; color: #9ca3af; text-align: center; }
+        </style>
+    </head>
+    <body>
+        <div class="email-container">
+            <div class="header">
+                <h1>Factura de Proyecto de Cocina</h1>
+            </div>
+
+            <p>Hola <strong>{{CustomerName}}</strong>,</p>
+            <p>Adjunto encontrarás la factura de tu proyecto de cocina. Puedes descargarla desde el enlace a continuación.</p>
+
+            <div class="section-title">Detalles del Proyecto</div>
+            <div class="field">
+                <span class="label">Proyecto:</span>
+                <span class="value"> {{ProjectName}}</span>
+            </div>
+            <div class="field">
+                <span class="label">N° de Pedido:</span>
+                <span class="value"> #{{ProjectId}}</span>
+            </div>
+            <div class="field">
+                <span class="label">Estado:</span>
+                <span class="value"> {{ProjectStatus}}</span>
+            </div>
+            <div class="field">
+                <span class="label">Fecha:</span>
+                <span class="value"> {{ProjectDate}}</span>
+            </div>
+            <div class="field">
+                <span class="label">Total estimado:</span>
+                <span class="value"> {{TotalPrice}}</span>
+            </div>
+
+            {{#if InvoiceUrl}}
+            <div style="text-align: center; margin-top: 28px;">
+                <a href="{{InvoiceUrl}}" class="invoice-btn" target="_blank">
+                    Descargar Factura PDF
+                </a>
+            </div>
+            {{/if}}
+
+            <div class="footer">
+                <p>Grupo CONCEPTOS S.U.R.L — www.dconceptos.com</p>
+                <p>Si tienes dudas, responde a este correo o contáctanos directamente.</p>
+            </div>
+        </div>
+    </body>
+</html>

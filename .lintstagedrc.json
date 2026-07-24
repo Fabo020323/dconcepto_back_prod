@@ -1,0 +1,6 @@
+{
+    "*.js": [
+        "oxlint -c .oxlintrc.json --fix --fix-suggestions --fix-dangerously",
+        "prettier -w"
+    ]
+}

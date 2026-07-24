@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "gift_card_codes",
+  "info": {
+    "name": "gift-card-codes",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "code": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "used": {
+      "type": "boolean",
+      "required": true,
+      "default": false
+    },
+    "giftCard": {
+      "model": "gift-card",
+      "via": "giftCardCodes"
+    }
+  }
+}

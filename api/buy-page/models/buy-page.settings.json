@@ -1,0 +1,24 @@
+{
+  "kind": "singleType",
+  "collectionName": "buy_pages",
+  "info": {
+    "name": "Buy Page",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "header": {
+      "type": "string",
+      "unique": false,
+      "required": true
+    },
+    "bagProduct": {
+      "model": "product",
+      "required": true
+    }
+  }
+}

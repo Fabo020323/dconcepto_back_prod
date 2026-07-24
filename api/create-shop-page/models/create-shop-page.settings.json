@@ -1,0 +1,71 @@
+{
+  "kind": "singleType",
+  "collectionName": "create_shop_pages",
+  "info": {
+    "name": "Create Shop Page",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "whatIs": {
+      "type": "text",
+      "required": true
+    },
+    "whatCanYouDo": {
+      "type": "text",
+      "required": true
+    },
+    "advantages": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.advantage",
+      "required": true
+    },
+    "readyProductsDescription": {
+      "type": "text",
+      "required": true
+    },
+    "catalogSellingDescription": {
+      "type": "text",
+      "required": true
+    },
+    "conditionsTitle": {
+      "type": "string",
+      "required": true
+    },
+    "conditionsDescription": {
+      "type": "text",
+      "required": true
+    },
+    "conditionsAdvantages": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.advantage",
+      "required": true
+    },
+    "steps": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.step-info",
+      "required": true
+    },
+    "questions": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.question",
+      "required": true
+    }
+  }
+}

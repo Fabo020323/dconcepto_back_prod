@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/grilles-and-ironworks-components",
+      "handler": "grilles-and-ironworks-components.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/grilles-and-ironworks-components/count",
+      "handler": "grilles-and-ironworks-components.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/grilles-and-ironworks-components/:id",
+      "handler": "grilles-and-ironworks-components.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/grilles-and-ironworks-components",
+      "handler": "grilles-and-ironworks-components.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/grilles-and-ironworks-components/:id",
+      "handler": "grilles-and-ironworks-components.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/grilles-and-ironworks-components/:id",
+      "handler": "grilles-and-ironworks-components.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

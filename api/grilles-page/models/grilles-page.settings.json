@@ -1,0 +1,46 @@
+{
+  "kind": "singleType",
+  "collectionName": "grilles_pages",
+  "info": {
+    "name": "GrillesPage",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "squareMeterPrice": {
+      "type": "decimal",
+      "default": 0,
+      "min": 0
+    },
+    "motorizedPrice": {
+      "type": "decimal",
+      "default": 0,
+      "min": 0
+    },
+    "mainImage": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "grilles_bar_perfils": {
+      "collection": "grilles-and-ironworks-bar-perfil"
+    },
+    "grilles_projects": {
+      "collection": "grilles-and-ironworks-project"
+    },
+    "mainBanner": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.main-banner"
+    }
+  }
+}

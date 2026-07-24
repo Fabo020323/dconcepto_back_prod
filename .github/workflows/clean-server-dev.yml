@@ -1,0 +1,20 @@
+name: Clean Server Dev
+
+on:
+  workflow_dispatch:
+
+jobs:
+
+  clearn:
+    runs-on: dconceptos
+
+
+    defaults:
+      run:
+        working-directory: /home/github-runner/ci-cd/cms-dconceptos-test
+
+    steps:
+      - name: Cleanup
+        run: docker rmi $(docker images -f "dangling=true" -q)
+
+     

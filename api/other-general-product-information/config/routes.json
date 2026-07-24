@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/other-general-product-informations",
+      "handler": "other-general-product-information.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/other-general-product-informations/count",
+      "handler": "other-general-product-information.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/other-general-product-informations/:id",
+      "handler": "other-general-product-information.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/other-general-product-informations",
+      "handler": "other-general-product-information.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/other-general-product-informations/:id",
+      "handler": "other-general-product-information.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/other-general-product-informations/:id",
+      "handler": "other-general-product-information.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

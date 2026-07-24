@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "grilles_and_ironworks_components",
+  "info": {
+    "name": "GrillesComponents",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "image": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "price": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "grilles_bar_perfil": {
+      "model": "grilles-and-ironworks-bar-perfil",
+      "via": "grilles_components"
+    },
+    "motorizable": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

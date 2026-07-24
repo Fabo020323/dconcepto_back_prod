@@ -1,0 +1,26 @@
+{
+  "kind": "collectionType",
+  "collectionName": "shop_orders",
+  "info": {
+    "name": "Shop Order",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "product": {
+      "model": "prefacture-product",
+      "via": "shopOrder"
+    },
+    "state": {
+      "type": "enumeration",
+      "enum": ["pending", "crafting", "delivered"]
+    },
+    "shop": {
+      "model": "shop"
+    }
+  }
+}

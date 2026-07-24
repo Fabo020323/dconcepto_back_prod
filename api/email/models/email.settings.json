@@ -1,0 +1,19 @@
+{
+  "kind": "singleType",
+  "collectionName": "emails",
+  "info": {
+    "name": "Email",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "support": {
+      "type": "email",
+      "required": true
+    }
+  }
+}

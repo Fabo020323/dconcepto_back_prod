@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_main_kitchen_appliance_catalogs",
+  "info": {
+    "name": "Kitchen Appliance Catalog",
+    "icon": "plug"
+  },
+  "options": {},
+  "attributes": {
+    "stove": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.kitchen-catalog-option"
+    },
+    "hood": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.kitchen-catalog-option"
+    },
+    "oven": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.kitchen-catalog-option"
+    },
+    "microwave": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.kitchen-catalog-option"
+    }
+  }
+}

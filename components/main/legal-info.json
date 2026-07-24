@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_main_legal_infos",
+  "info": {
+    "name": "Legal Info",
+    "icon": "address-card"
+  },
+  "options": {},
+  "attributes": {
+    "termsAndConditions": {
+      "type": "richtext",
+      "required": true
+    },
+    "privacyPolicy": {
+      "type": "richtext",
+      "required": true
+    },
+    "cookiesPolicy": {
+      "type": "richtext",
+      "required": true
+    },
+    "delivery": {
+      "type": "richtext",
+      "required": true
+    },
+    "paymentMethods": {
+      "type": "richtext",
+      "required": true
+    },
+    "copyright": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

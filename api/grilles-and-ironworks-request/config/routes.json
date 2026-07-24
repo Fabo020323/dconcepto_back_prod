@@ -1,0 +1,60 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/grilles-and-ironworks-requests",
+      "handler": "grilles-and-ironworks-request.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/grilles-and-ironworks-requests/count",
+      "handler": "grilles-and-ironworks-request.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/grilles-and-ironworks-requests/:id",
+      "handler": "grilles-and-ironworks-request.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/grilles-and-ironworks-requests",
+      "handler": "grilles-and-ironworks-request.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/grilles-and-ironworks-requests/:id",
+      "handler": "grilles-and-ironworks-request.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/grilles-and-ironworks-requests/:id",
+      "handler": "grilles-and-ironworks-request.delete",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/grilles-and-ironworks-requests/send-facture/:id",
+      "handler": "grilles-and-ironworks-request.sendFacture",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "shop_carts",
+  "info": {
+    "name": "Shop Cart",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "user": {
+      "via": "shopCart",
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "products": {
+      "via": "shopCart",
+      "collection": "shop-cart-product"
+    },
+    "cards": {
+      "collection": "shop-cart-card",
+      "via": "shopCart"
+    },
+    "numberOfBags": {
+      "type": "integer",
+      "required": true,
+      "min": 0
+    },
+    "bagsAccepted": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    }
+  }
+}

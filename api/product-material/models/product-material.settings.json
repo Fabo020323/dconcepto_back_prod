@@ -1,0 +1,23 @@
+{
+  "kind": "collectionType",
+  "collectionName": "product_materials",
+  "info": {
+    "name": "Product Material"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "required": true,
+      "type": "string",
+      "unique": true
+    },
+    "products": {
+      "via": "materials",
+      "collection": "product"
+    }
+  }
+}

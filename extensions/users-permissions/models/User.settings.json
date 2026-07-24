@@ -1,0 +1,151 @@
+{
+  "kind": "collectionType",
+  "collectionName": "users-permissions_user",
+  "info": {
+    "name": "User",
+    "description": ""
+  },
+  "options": {
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "username": {
+      "type": "string",
+      "minLength": 3,
+      "unique": true,
+      "required": true
+    },
+    "email": {
+      "type": "email",
+      "minLength": 6,
+      "required": true
+    },
+    "provider": {
+      "type": "string"
+    },
+    "password": {
+      "type": "password",
+      "minLength": 6,
+      "private": true
+    },
+    "resetPasswordToken": {
+      "type": "string",
+      "private": true
+    },
+    "confirmed": {
+      "type": "boolean",
+      "default": false
+    },
+    "blocked": {
+      "type": "boolean",
+      "default": false
+    },
+    "role": {
+      "via": "users",
+      "plugin": "users-permissions",
+      "model": "role"
+    },
+    "avatar": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "firstName": {
+      "type": "string"
+    },
+    "lastName": {
+      "type": "string"
+    },
+    "birthDate": {
+      "type": "date"
+    },
+    "memberNumber": {
+      "type": "string"
+    },
+    "phones": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.phone-number"
+    },
+    "addresses": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.address"
+    },
+    "creditCards": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.credit-card"
+    },
+    "requests": {
+      "via": "client",
+      "collection": "request"
+    },
+    "factures": {
+      "collection": "facture",
+      "via": "commercial"
+    },
+    "prefactures": {
+      "collection": "prefacture",
+      "via": "commercial"
+    },
+    "evaluations": {
+      "via": "user",
+      "collection": "product-evaluation"
+    },
+    "shopCart": {
+      "via": "user",
+      "model": "shop-cart"
+    },
+    "favoriteProducts": {
+      "collection": "favorite-product",
+      "via": "user"
+    },
+    "buyOrders": {
+      "collection": "buy-order",
+      "via": "user"
+    },
+    "shopEvaluations": {
+      "via": "user",
+      "collection": "shop-evaluation"
+    },
+    "notifications": {
+      "via": "user",
+      "collection": "notification"
+    },
+    "shop": {
+      "model": "shop",
+      "via": "user"
+    },
+    "grilles_projects": {
+      "via": "user",
+      "collection": "grilles-and-ironworks-project"
+    },
+    "design_quotes": {
+      "via": "user",
+      "collection": "design-quote"
+    },
+    "kitchen_projects": {
+      "via": "user",
+      "collection": "kitchen-project"
+    },
+    "membership_card": {
+      "via": "users_permissions_user",
+      "model": "membership-card"
+    },
+    "requests_created": {
+      "via": "creator",
+      "collection": "request"
+    },
+    "products_lists": {
+      "via": "user",
+      "collection": "products-list"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "collectionType",
+  "collectionName": "product_categories",
+  "info": {
+    "name": "Product Category"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "required": true,
+      "type": "string"
+    },
+    "image": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": true
+    },
+    "icon": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload"
+    },
+    "productsInStance": {
+      "via": "stances",
+      "collection": "product"
+    },
+    "parentCategory": {
+      "model": "product-category",
+      "via": "childrenCategories"
+    },
+    "childrenCategories": {
+      "collection": "product-category",
+      "via": "parentCategory"
+    },
+    "kitchenPdfCategories": {
+      "collection": "kitchen-pdf-category",
+      "via": "categories"
+    },
+    "productsInClassifications": {
+      "via": "classifications",
+      "collection": "product"
+    }
+  }
+}

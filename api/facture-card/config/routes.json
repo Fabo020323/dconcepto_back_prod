@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/facture-cards",
+      "handler": "facture-card.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/facture-cards/count",
+      "handler": "facture-card.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/facture-cards/:id",
+      "handler": "facture-card.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/facture-cards",
+      "handler": "facture-card.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/facture-cards/:id",
+      "handler": "facture-card.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/facture-cards/:id",
+      "handler": "facture-card.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_main_meta_names",
+  "info": {
+    "name": "Meta Name",
+    "icon": "align-center"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

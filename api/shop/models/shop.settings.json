@@ -1,0 +1,134 @@
+{
+  "kind": "collectionType",
+  "collectionName": "shops",
+  "info": {
+    "name": "Shop",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "address": {
+      "type": "text",
+      "required": true
+    },
+    "phone": {
+      "type": "string",
+      "required": true
+    },
+    "logo": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": true,
+      "pluginOptions": {}
+    },
+    "waterMark": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "offers": {
+      "via": "shop",
+      "collection": "offer"
+    },
+    "promotions": {
+      "via": "shop",
+      "collection": "promotion"
+    },
+    "evaluations": {
+      "collection": "shop-evaluation",
+      "via": "shop"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name",
+      "required": true
+    },
+    "metaDescription": {
+      "type": "text"
+    },
+    "type": {
+      "model": "shop-type",
+      "via": "shops"
+    },
+    "legalStatus": {
+      "type": "enumeration",
+      "enum": [
+        "tcp",
+        "cooperative",
+        "stateCompany",
+        "privateCompany",
+        "artisans",
+        "other"
+      ]
+    },
+    "documentation": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "files"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "whatsapp": {
+      "type": "string",
+      "required": false
+    },
+    "email": {
+      "type": "string"
+    },
+    "contactName": {
+      "type": "string"
+    },
+    "contactPhone": {
+      "type": "string"
+    },
+    "contactWhatsapp": {
+      "type": "string"
+    },
+    "contactEmail": {
+      "type": "string"
+    },
+    "contactAddress": {
+      "type": "string"
+    },
+    "additionalInfo": {
+      "type": "text"
+    },
+    "otherType": {
+      "type": "text"
+    },
+    "termsAndConditions": {
+      "type": "text",
+      "required": false
+    },
+    "user": {
+      "via": "shop",
+      "plugin": "users-permissions",
+      "model": "user"
+    }
+  }
+}

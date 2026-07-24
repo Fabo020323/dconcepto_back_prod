@@ -1,0 +1,20 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/kitchen-appointment-settings",
+      "handler": "kitchen-appointment-settings.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/kitchen-appointment-settings",
+      "handler": "kitchen-appointment-settings.update",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

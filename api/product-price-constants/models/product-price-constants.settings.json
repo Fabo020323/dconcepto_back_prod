@@ -1,0 +1,34 @@
+{
+  "kind": "singleType",
+  "collectionName": "product_price_constants",
+  "info": {
+    "name": "Product Price Constants"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "airplane": {
+      "type": "decimal",
+      "required": true,
+      "default": 1
+    },
+    "ship": {
+      "type": "decimal",
+      "default": 1,
+      "required": true
+    },
+    "percentPrice": {
+      "type": "decimal",
+      "required": true,
+      "default": 1
+    },
+    "percentExtra": {
+      "type": "decimal",
+      "default": 1,
+      "required": true
+    }
+  }
+}

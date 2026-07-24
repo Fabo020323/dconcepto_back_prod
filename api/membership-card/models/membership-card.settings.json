@@ -1,0 +1,92 @@
+{
+  "kind": "collectionType",
+  "collectionName": "membership_cards",
+  "info": {
+    "name": "Membership Card",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "code": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "membership": {
+      "via": "membership_cards",
+      "model": "membership"
+    },
+    "expirationDate": {
+      "type": "date"
+    },
+    "users_permissions_user": {
+      "plugin": "users-permissions",
+      "model": "user",
+      "via": "membership_card"
+    },
+    "info": {
+      "type": "string",
+      "required": false
+    },
+    "state": {
+      "type": "enumeration",
+      "enum": [
+        "pagado",
+        "pendiente",
+        "inactivo"
+      ],
+      "default": "inactivo"
+    },
+    "onStore": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "businessName": {
+      "type": "string"
+    },
+    "businessTaxId": {
+      "type": "string"
+    },
+    "businessAddress": {
+      "type": "text"
+    },
+    "businessPhone": {
+      "type": "string"
+    },
+    "businessEmail": {
+      "type": "email"
+    },
+    "businessWebsite": {
+      "type": "string"
+    },
+    "businessType": {
+      "type": "string"
+    },
+    "businessDocuments": {
+      "collection": "file",
+      "via": "related",
+      "allowedTypes": [
+        "files",
+        "images"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "businessLogo": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    }
+  }
+}

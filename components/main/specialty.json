@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_main_specialties",
+  "info": {
+    "name": "Specialty",
+    "icon": "gopuram"
+  },
+  "options": {},
+  "attributes": {
+    "Specialty": {
+      "type": "string"
+    }
+  }
+}

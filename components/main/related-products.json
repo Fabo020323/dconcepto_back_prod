@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_main_related_products",
+  "info": {
+    "name": "RelatedProducts",
+    "icon": "angry",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "products": {
+      "collection": "product"
+    }
+  }
+}

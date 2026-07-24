@@ -1,0 +1,49 @@
+{
+  "kind": "collectionType",
+  "collectionName": "shop_cart_products",
+  "info": {
+    "name": "Shop Cart Product",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "count": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "deliveryType": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "ship",
+        "airplane"
+      ],
+      "default": "ship"
+    },
+    "product": {
+      "model": "product",
+      "required": true
+    },
+    "shopCart": {
+      "via": "products",
+      "model": "shop-cart",
+      "required": true
+    },
+    "withAssemble": {
+      "type": "boolean",
+      "default": false
+    },
+    "kitchen_project": {
+      "model": "kitchen-project",
+      "required": false
+    },
+    "product_list": {
+      "model": "products-list"
+    }
+  }
+}

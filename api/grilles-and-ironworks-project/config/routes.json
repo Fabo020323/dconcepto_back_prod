@@ -1,0 +1,68 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/grilles-and-ironworks-projects/public-gallery",
+      "handler": "grilles-and-ironworks-project.publicGallery",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/grilles-and-ironworks-projects/public-gallery/:id",
+      "handler": "grilles-and-ironworks-project.publicGalleryById",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/grilles-and-ironworks-projects",
+      "handler": "grilles-and-ironworks-project.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/grilles-and-ironworks-projects/count",
+      "handler": "grilles-and-ironworks-project.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/grilles-and-ironworks-projects/:id",
+      "handler": "grilles-and-ironworks-project.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/grilles-and-ironworks-projects",
+      "handler": "grilles-and-ironworks-project.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/grilles-and-ironworks-projects/:id",
+      "handler": "grilles-and-ironworks-project.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/grilles-and-ironworks-projects/:id",
+      "handler": "grilles-and-ironworks-project.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

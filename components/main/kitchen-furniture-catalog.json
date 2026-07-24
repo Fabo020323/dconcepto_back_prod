@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_main_kitchen_furniture_catalogs",
+  "info": {
+    "name": "Kitchen Furniture Catalog",
+    "icon": "th-large"
+  },
+  "options": {},
+  "attributes": {
+    "wall_cabinets": {
+      "type": "component",
+      "repeatable": false,
+      "component": "main.kitchen-furniture-section"
+    },
+    "base_cabinets": {
+      "type": "component",
+      "repeatable": false,
+      "component": "main.kitchen-furniture-section"
+    },
+    "tower_cabinets": {
+      "type": "component",
+      "repeatable": false,
+      "component": "main.kitchen-furniture-section"
+    }
+  }
+}

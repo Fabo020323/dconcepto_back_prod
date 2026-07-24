@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_main_questions",
+  "info": {
+    "name": "Question",
+    "icon": "align-right"
+  },
+  "options": {},
+  "attributes": {
+    "question": {
+      "type": "string",
+      "required": true
+    },
+    "answer": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

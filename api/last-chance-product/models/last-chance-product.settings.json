@@ -1,0 +1,19 @@
+{
+  "kind": "collectionType",
+  "collectionName": "last_chance_products",
+  "info": {
+    "name": "last-chance-product",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "product": {
+      "via": "lastChanceProduct",
+      "model": "product"
+    }
+  }
+}

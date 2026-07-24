@@ -1,0 +1,100 @@
+{
+  "kind": "collectionType",
+  "collectionName": "product_evaluations",
+  "info": {
+    "name": "Product Evaluation",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "generalEvaluation": {
+      "type": "decimal",
+      "required": false,
+      "min": 0,
+      "max": 5
+    },
+    "qualityPriceEvaluation": {
+      "type": "decimal",
+      "required": true,
+      "min": 0,
+      "max": 5
+    },
+    "utilityEvaluation": {
+      "type": "decimal",
+      "required": true,
+      "min": 0,
+      "max": 5
+    },
+    "durabilityEvaluation": {
+      "type": "decimal",
+      "required": true,
+      "min": 0,
+      "max": 5
+    },
+    "qualityEvaluation": {
+      "type": "decimal",
+      "required": true,
+      "min": 0,
+      "max": 5
+    },
+    "designEvaluation": {
+      "type": "decimal",
+      "required": true,
+      "min": 0,
+      "max": 5
+    },
+    "generalOpinion": {
+      "type": "enumeration",
+      "enum": [
+        "VeryBad",
+        "Bad",
+        "Regular",
+        "Good",
+        "VeryGood"
+      ],
+      "required": true
+    },
+    "comment": {
+      "type": "text"
+    },
+    "isRecommended": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "product": {
+      "via": "evaluations",
+      "model": "product"
+    },
+    "user": {
+      "via": "evaluations",
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "images": {
+      "collection": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "imagesVideos": {
+      "collection": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images",
+        "videos"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    }
+  }
+}

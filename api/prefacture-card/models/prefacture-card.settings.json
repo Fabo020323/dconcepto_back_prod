@@ -1,0 +1,28 @@
+{
+  "kind": "collectionType",
+  "collectionName": "prefacture_cards",
+  "info": {
+    "name": "Prefacture Card"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "count": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "card": {
+      "model": "gift-card",
+      "required": true
+    },
+    "prefacture": {
+      "via": "cards",
+      "model": "prefacture",
+      "required": true
+    }
+  }
+}

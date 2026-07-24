@@ -1,0 +1,37 @@
+{
+  "collectionName": "components_main_grilles_project_items",
+  "info": {
+    "name": "GrillesProjectItem",
+    "icon": "project-diagram",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "modules": {
+      "type": "integer"
+    },
+    "dimensions": {
+      "type": "component",
+      "repeatable": false,
+      "component": "main.dimension",
+      "required": true
+    },
+    "motorized": {
+      "type": "boolean",
+      "default": false,
+      "required": false
+    },
+    "color": {
+      "type": "enumeration",
+      "enum": [
+        "white",
+        "gray",
+        "black"
+      ],
+      "required": false
+    },
+    "grilles_component": {
+      "model": "grilles-and-ironworks-components"
+    }
+  }
+}

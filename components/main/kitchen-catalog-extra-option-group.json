@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_main_kitchen_catalog_extra_option_groups",
+  "info": {
+    "name": "Kitchen Catalog Extra Option Group",
+    "icon": "layer-group"
+  },
+  "options": {},
+  "attributes": {
+    "slot": {
+      "type": "string",
+      "required": true
+    },
+    "title": {
+      "type": "string"
+    },
+    "options": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.kitchen-catalog-option"
+    }
+  }
+}

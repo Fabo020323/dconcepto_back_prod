@@ -1,0 +1,58 @@
+{
+  "kind": "singleType",
+  "collectionName": "website_data",
+  "info": {
+    "name": "Website Data",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "logo": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": ["images"],
+      "plugin": "upload",
+      "required": true,
+      "pluginOptions": {}
+    },
+    "contactInfo": {
+      "type": "component",
+      "component": "main.contact-info",
+      "repeatable": false,
+      "required": true
+    },
+    "helpInfo": {
+      "type": "richtext",
+      "required": true
+    },
+    "legalInfo": {
+      "type": "component",
+      "component": "main.legal-info",
+      "repeatable": false,
+      "required": true
+    },
+    "subscriptionMessage": {
+      "type": "string",
+      "required": true
+    },
+    "customServices": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.custom-service"
+    },
+    "socialNetworks": {
+      "type": "component",
+      "repeatable": false,
+      "component": "main.social-networks"
+    },
+    "sellWithUs": {
+      "type": "component",
+      "repeatable": false,
+      "component": "main.sell-with-us"
+    }
+  }
+}

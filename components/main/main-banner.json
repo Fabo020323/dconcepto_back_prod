@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_main_main_banners",
+  "info": {
+    "name": "mainBanner",
+    "icon": "closed-captioning",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "text",
+      "required": true
+    },
+    "image": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": true,
+      "pluginOptions": {}
+    },
+    "to": {
+      "type": "string"
+    },
+    "buttonTitle": {
+      "type": "string"
+    }
+  }
+}

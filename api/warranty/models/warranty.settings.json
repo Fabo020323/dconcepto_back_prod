@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "warranties",
+  "info": {
+    "name": "Warranty"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "description": {
+      "type": "text"
+    },
+    "time": {
+      "type": "integer"
+    },
+    "timeSelect": {
+      "type": "enumeration",
+      "enum": [
+        "month",
+        "year"
+      ]
+    },
+    "product": {
+      "via": "warranty",
+      "model": "product"
+    }
+  }
+}

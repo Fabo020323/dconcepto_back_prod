@@ -1,0 +1,91 @@
+{
+  "kind": "collectionType",
+  "collectionName": "service_orders",
+  "info": {
+    "name": "service Order",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "mobile": {
+      "type": "string"
+    },
+    "legalHome": {
+      "type": "string"
+    },
+    "personalId": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "buildingWorkAddress": {
+      "type": "string"
+    },
+    "organization": {
+      "type": "string"
+    },
+    "subordination": {
+      "type": "string"
+    },
+    "titularCup": {
+      "type": "string"
+    },
+    "titularMlc": {
+      "type": "string"
+    },
+    "agency": {
+      "type": "string"
+    },
+    "tributaryInscription": {
+      "type": "string"
+    },
+    "commercialInscription": {
+      "type": "string"
+    },
+    "mercantilInscription": {
+      "type": "string"
+    },
+    "representation": {
+      "type": "string"
+    },
+    "position": {
+      "type": "string"
+    },
+    "resolution": {
+      "type": "string"
+    },
+    "serviceType": {
+      "type": "enumeration",
+      "enum": [
+        "TechAssistance",
+        "InnerDesign",
+        "LandscapeDesign",
+        "InvestmentProjectsManagement",
+        "AuthorControl",
+        "Other",
+        "NewBuildingWork",
+        "Remodel",
+        "Increase",
+        "Building",
+        "Maintenance"
+      ]
+    },
+    "buildingWorkName": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  }
+}

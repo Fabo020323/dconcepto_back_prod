@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_main_dimensions",
+  "info": {
+    "name": "Dimension",
+    "icon": "archway",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "width": {
+      "type": "decimal"
+    },
+    "height": {
+      "type": "decimal"
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "kind": "collectionType",
+  "collectionName": "kitchen_projects",
+  "info": {
+    "name": "KitchenProject",
+    "description": "Proyecto de cocina que agrupa múltiples productos"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "budget": {
+      "type": "decimal",
+      "default": 0,
+      "min": 0
+    },
+    "code": {
+      "type": "string",
+      "unique": true
+    },
+    "products": {
+      "collection": "product"
+    },
+    "total_price": {
+      "type": "decimal",
+      "default": 0,
+      "min": 0
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": [
+        "draft",
+        "in_progress",
+        "pending_approval",
+        "approved",
+        "completed",
+        "cancelled"
+      ],
+      "default": "draft"
+    },
+    "mainImage": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "user": {
+      "via": "kitchen_projects",
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "images": {
+      "collection": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "planos": {
+      "collection": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "notes": {
+      "type": "text"
+    },
+    "manual_labor_price": {
+      "type": "decimal",
+      "default": 0,
+      "min": 0
+    },
+    "delivery_date": {
+      "type": "date"
+    },
+    "client_name": {
+      "type": "string"
+    },
+    "client_email": {
+      "type": "email"
+    },
+    "client_phone": {
+      "type": "string"
+    },
+    "form_version": {
+      "type": "string"
+    },
+    "origin": {
+      "type": "enumeration",
+      "enum": [
+        "frontend_wizard",
+        "backoffice",
+        "legacy"
+      ],
+      "default": "frontend_wizard"
+    },
+    "space_dimensions": {
+      "type": "json"
+    },
+    "layout_configuration": {
+      "type": "json"
+    },
+    "selected_sections": {
+      "type": "json"
+    },
+    "wall_cabinets": {
+      "type": "json"
+    },
+    "base_cabinets": {
+      "type": "json"
+    },
+    "tower_cabinets": {
+      "type": "json"
+    },
+    "appliances": {
+      "type": "json"
+    },
+    "countertops": {
+      "type": "json"
+    },
+    "sinks": {
+      "type": "json"
+    },
+    "summary_snapshot": {
+      "type": "json"
+    },
+    "Facturas": {
+      "collection": "file",
+      "via": "related",
+      "allowedTypes": [
+        "files"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "shop_cart_products": {
+      "collection": "shop-cart-product",
+      "via": "kitchen_project"
+    },
+    "request": {
+      "model": "request"
+    },
+    "requests": {
+      "collection": "request",
+      "via": "kitchen_project"
+    }
+  }
+}

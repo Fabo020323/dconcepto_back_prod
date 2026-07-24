@@ -1,0 +1,48 @@
+{
+  "kind": "collectionType",
+  "collectionName": "prefacture_products",
+  "info": {
+    "name": "Prefacture Product"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "count": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "state": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "confirmationRequired",
+        "confirmed",
+        "buyed",
+        "inProduction",
+        "dispatching",
+        "delivered"
+      ]
+    },
+    "price": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "product": {
+      "model": "product",
+      "required": true
+    },
+    "prefacture": {
+      "via": "products",
+      "model": "prefacture"
+    },
+    "shopOrder": {
+      "via": "product",
+      "model": "shop-order"
+    }
+  }
+}

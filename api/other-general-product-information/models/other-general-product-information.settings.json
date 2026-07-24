@@ -1,0 +1,24 @@
+{
+  "kind": "collectionType",
+  "collectionName": "other_general_product_informations",
+  "info": {
+    "name": "Other General Product Information"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "description": {
+      "type": "text"
+    },
+    "name": {
+      "type": "string"
+    },
+    "product": {
+      "via": "other_general_product_informations",
+      "model": "product"
+    }
+  }
+}

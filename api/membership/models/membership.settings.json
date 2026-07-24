@@ -1,0 +1,68 @@
+{
+  "kind": "collectionType",
+  "collectionName": "memberships",
+  "info": {
+    "name": "Membership",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "slug": {
+      "type": "uid",
+      "targetField": "name"
+    },
+    "name": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "membershipType": {
+      "type": "enumeration",
+      "enum": [
+        "personal",
+        "business"
+      ],
+      "default": "personal",
+      "required": true
+    },
+    "mainImage": {
+      "collection": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "inStoreCount": {
+      "type": "integer",
+      "default": 0,
+      "min": 0
+    },
+    "price": {
+      "type": "decimal",
+      "required": true,
+      "default": 0,
+      "min": 0
+    },
+    "membership_cards": {
+      "via": "membership",
+      "collection": "membership-card"
+    },
+    "discount": {
+      "type": "decimal",
+      "default": 0,
+      "required": true,
+      "min": 0,
+      "max": 1
+    },
+    "features": {
+      "type": "text"
+    }
+  }
+}

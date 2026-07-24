@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_main_services",
+  "info": {
+    "name": "services",
+    "icon": "audio-description"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "image": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": true,
+      "pluginOptions": {}
+    },
+    "to": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/shop-carts",
+      "handler": "shop-cart.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/shop-cart",
+      "handler": "shop-cart.shopCart",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/shop-carts/count",
+      "handler": "shop-cart.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/shop-carts/:id",
+      "handler": "shop-cart.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/shop-carts",
+      "handler": "shop-cart.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/shop-carts/:id",
+      "handler": "shop-cart.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/shop-carts/:id",
+      "handler": "shop-cart.delete",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/shop-cart/clean",
+      "handler": "shop-cart.clean",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/shop-cart/add-bags",
+      "handler": "shop-cart.addBags",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/shop-cart/toggle-assemble/:cartProductId",
+      "handler": "shop-cart.toggleAssemble",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "collectionType",
+  "collectionName": "extra_fields",
+  "info": {
+    "name": "Extra Field"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "required": true,
+      "type": "string",
+      "unique": true
+    }
+  }
+}

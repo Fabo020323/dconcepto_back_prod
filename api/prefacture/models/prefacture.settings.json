@@ -1,0 +1,81 @@
+{
+  "kind": "collectionType",
+  "collectionName": "prefactures",
+  "info": {
+    "name": "Prefacture",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "date": {
+      "type": "date",
+      "required": true
+    },
+    "membershipDiscount": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "bagsExtra": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "logisticExtra": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "securityExtra": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "transportExtra": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "taxesExtra": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "subtotal": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "finalPrice": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "commercial": {
+      "via": "prefactures",
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "products": {
+      "collection": "prefacture-product",
+      "via": "prefacture"
+    },
+    "cards": {
+      "collection": "prefacture-card",
+      "via": "prefacture"
+    },
+    "request": {
+      "via": "prefacture",
+      "model": "request"
+    },
+    "factures": {
+      "collection": "facture",
+      "via": "prefacture",
+      "required": true
+    }
+  }
+}

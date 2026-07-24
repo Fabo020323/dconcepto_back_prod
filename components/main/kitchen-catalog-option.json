@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_main_kitchen_catalog_options",
+  "info": {
+    "name": "Kitchen Catalog Option",
+    "icon": "list"
+  },
+  "options": {},
+  "attributes": {
+    "optionId": {
+      "type": "string",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "type": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "imageUrl": {
+      "type": "string"
+    },
+    "code": {
+      "type": "string"
+    },
+    "series": {
+      "type": "string"
+    },
+    "color": {
+      "type": "string"
+    },
+    "group": {
+      "type": "string"
+    },
+    "previewColor": {
+      "type": "string"
+    },
+    "previewStyle": {
+      "type": "text"
+    }
+  }
+}

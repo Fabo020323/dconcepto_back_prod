@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/grilles-page",
+      "handler": "grilles-page.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/grilles-page",
+      "handler": "grilles-page.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/grilles-page",
+      "handler": "grilles-page.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

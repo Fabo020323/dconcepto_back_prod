@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "offers",
+  "info": {
+    "name": "Offer",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "start": {
+      "type": "date"
+    },
+    "end": {
+      "type": "date"
+    },
+    "percent": {
+      "type": "integer",
+      "required": true
+    },
+    "shop": {
+      "via": "offers",
+      "model": "shop"
+    },
+    "products": {
+      "via": "offers",
+      "collection": "product"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_main_advantages",
+  "info": {
+    "name": "Advantage",
+    "icon": "angle-double-left"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

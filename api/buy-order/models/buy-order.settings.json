@@ -1,0 +1,76 @@
+{
+  "kind": "collectionType",
+  "collectionName": "buy_orders",
+  "info": {
+    "name": "Buy Order"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "budget": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "payment": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "ticketPrice": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "providerProfit": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "finalPrice": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "weight": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "state": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "NoState",
+        "Accepted",
+        "Buyed",
+        "Mounted",
+        "Delivered",
+        "Payed"
+      ]
+    },
+    "topDate": {
+      "required": true,
+      "type": "date"
+    },
+    "creationDate": {
+      "required": true,
+      "type": "date"
+    },
+    "acceptDate": {
+      "type": "date"
+    },
+    "user": {
+      "via": "buyOrders",
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "products": {
+      "via": "buyOrder",
+      "collection": "buy-order-product"
+    }
+  }
+}

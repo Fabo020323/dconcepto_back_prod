@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "users-permissions_permission",
+  "info": {
+    "name": "permission",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {
+    "content-manager": {
+      "visible": true
+    }
+  },
+  "attributes": {
+    "type": {
+      "type": "string",
+      "required": true
+    },
+    "controller": {
+      "type": "string",
+      "required": true
+    },
+    "action": {
+      "type": "string",
+      "required": true
+    },
+    "enabled": {
+      "type": "boolean",
+      "required": false,
+      "default": true,
+      "private": true
+    },
+    "policy": {
+      "type": "string"
+    },
+    "role": {
+      "via": "permissions",
+      "plugin": "users-permissions",
+      "model": "role"
+    }
+  }
+}

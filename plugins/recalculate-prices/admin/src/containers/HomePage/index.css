@@ -1,0 +1,21 @@
+.recalculate-prices {
+  display: grid;
+  padding: 2rem;
+  justify-items: start;
+}
+
+.recalculate-prices button {
+  width: 150px;
+  height: 30px;
+  padding: 0 15px 2px;
+  font-weight: 600;
+  font-size: 1.3rem;
+  line-height: normal;
+  border-radius: 2px;
+  cursor: pointer;
+  background-color: #ffffff;
+  background-color: #007eff;
+  border: 1px solid #007eff;
+  color: #ffffff;
+  outline: none;
+}

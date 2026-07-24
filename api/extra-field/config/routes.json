@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/extra-fields",
+      "handler": "extra-field.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/extra-fields/count",
+      "handler": "extra-field.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/extra-fields/:id",
+      "handler": "extra-field.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/extra-fields",
+      "handler": "extra-field.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/extra-fields/:id",
+      "handler": "extra-field.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/extra-fields/:id",
+      "handler": "extra-field.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

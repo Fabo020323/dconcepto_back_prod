@@ -1,0 +1,61 @@
+name: Deplpoy to Dev
+
+on:
+  push:
+    branches:
+      # - 'main'
+  # workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create env
+        run: |
+          echo "HOST"=0.0.0.0 >> .env
+          echo "PORT"=8082 >> .env
+          echo "ADMIN_JWT_SECRET"=${{ secrets.ADMIN_JWT_SECRET_DEV }} >> .env
+          echo "JWT_SECRET"=${{ secrets.JWT_SECRET_DEV }} >> .env
+          echo "DATABASE_USERNAME"=${{ secrets.DATABASE_USERNAME_DEV }} >> .env
+          echo "DATABASE_PASSWORD"=${{ secrets.DATABASE_PASSWORD_DEV }} >> .env
+          echo "DATABASE_URL"=${{ secrets.DATABASE_URL_DEV }} >> .env
+          echo "CLOUDINARY_KEY"=${{ secrets.CLOUDINARY_KEY_DEV }} >> .env
+          echo "CLOUDINARY_SECRET"=${{ secrets.CLOUDINARY_SECRET_DEV }} >> .env
+          echo "STRIPE_SK"=${{ secrets.STRIPE_SK_DEV }} >> .env
+          echo "EMAIL_USER"=${{ secrets.EMAIL_USER_DEV }} >> .env
+          echo "EMAIL_PASS"=${{ secrets.EMAIL_PASS_DEV }} >> .env
+ 
+          echo "DATABASE_HOST=${{ vars.DATABASE_HOST_DEV }}" >> .env
+          echo "DATABASE_PORT=${{ vars.DATABASE_PORT_DEV }}" >> .env
+          echo "DATABASE_NAME=${{ vars.DATABASE_NAME_DEV }}" >> .env
+          echo "DATABASE_SSL=${{ vars.DATABASE_SSL_DEV }}" >> .env
+          echo "DATABASE_SCHEMA=${{ vars.DATABASE_SCHEMA_DEV }}" >> .env
+          echo "DATABASE_SSL_SELF=${{ vars.DATABASE_SSL_SELF_DEV }}" >> .env
+          echo "CLOUDINARY_NAME=${{ vars.CLOUDINARY_NAME_DEV }}" >> .env
+
+
+      - name: Build the Docker image
+        run: docker build . --file Dockerfile --tag jesusrlm/mdialityc:cms-dconceptos --no-cache
+      - name: Docker login
+        run: echo "${{ secrets.DOCKER_PASSWORD }}" | docker login -u ${{ secrets.DOCKER_USERNAME }} --password-stdin
+      - name: Docker push
+        run: docker push jesusrlm/mdialityc:cms-dconceptos
+
+  deploy:
+    runs-on: dconceptos
+
+    needs: build
+
+    defaults:
+      run:
+        working-directory: /home/github-runner/ci-cd/cms-dconceptos
+
+    steps:
+      - name: Docker login
+        run: echo "${{ secrets.DOCKER_PASSWORD }}" | sudo docker login -u ${{ secrets.DOCKER_USERNAME }} --password-stdin
+      - name: Pull image
+        run: sudo docker compose pull 
+      - name: Restart service
+        run: sudo docker compose down -v && sudo docker compose up -d --build --no-deps

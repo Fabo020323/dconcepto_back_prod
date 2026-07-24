@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/product-price-constants",
+      "handler": "product-price-constants.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/product-price-constants",
+      "handler": "product-price-constants.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/product-price-constants",
+      "handler": "product-price-constants.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

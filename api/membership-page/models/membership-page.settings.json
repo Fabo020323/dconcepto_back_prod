@@ -1,0 +1,61 @@
+{
+  "kind": "singleType",
+  "collectionName": "membership_pages",
+  "info": {
+    "name": "MembershipPage",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "introTitle": {
+      "type": "string",
+      "default": "Comunidad Conceptos",
+      "required": true
+    },
+    "introDescription": {
+      "type": "text",
+      "required": true
+    },
+    "introSecondaryDescription": {
+      "type": "text",
+      "required": true
+    },
+    "lookupTitle": {
+      "type": "string",
+      "default": "¿Ya eres miembro?",
+      "required": true
+    },
+    "lookupDescription": {
+      "type": "text",
+      "required": true
+    },
+    "pendingMembershipTitle": {
+      "type": "string",
+      "default": "Mi Membresía",
+      "required": true
+    },
+    "activeMembershipTitle": {
+      "type": "string",
+      "default": "¡Ya eres miembro!",
+      "required": true
+    },
+    "membershipNote": {
+      "type": "text",
+      "required": true
+    },
+    "cardImage": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    }
+  }
+}

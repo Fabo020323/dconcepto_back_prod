@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "products_lists",
+  "info": {
+    "name": "Products List",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "items": {
+      "collection": "favorite-product",
+      "via": "lists",
+      "dominant": true
+    },
+    "user": {
+      "plugin": "users-permissions",
+      "model": "user",
+      "via": "products_lists"
+    },
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "favorites"
+      ]
+    },
+    "shop_cart_products": {
+      "collection": "shop-cart-product",
+      "via": "product_list"
+    }
+  }
+}

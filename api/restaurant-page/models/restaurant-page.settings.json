@@ -1,0 +1,27 @@
+{
+  "kind": "singleType",
+  "collectionName": "restaurant_pages",
+  "info": {
+    "name": "Restaurant Page",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "heroSlides": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.hero-slide",
+      "min": 1,
+      "required": true
+    },
+    "active": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    }
+  }
+}

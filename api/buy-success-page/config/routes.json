@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/buy-success-page",
+      "handler": "buy-success-page.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/buy-success-page",
+      "handler": "buy-success-page.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/buy-success-page",
+      "handler": "buy-success-page.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

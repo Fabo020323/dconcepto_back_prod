@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_main_kitchen_front_options",
+  "info": {
+    "name": "Kitchen Front Option",
+    "icon": "columns"
+  },
+  "options": {},
+  "attributes": {
+    "optionId": {
+      "type": "string",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "color": {
+      "type": "string"
+    },
+    "imageUrl": {
+      "type": "string"
+    }
+  }
+}

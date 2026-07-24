@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_main_combo_products",
+  "info": {
+    "name": "Combo Product",
+    "icon": "archive"
+  },
+  "options": {},
+  "attributes": {
+    "count": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "product": {
+      "model": "product",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+    "$schema": "./node_modules/oxlint/configuration_schema.json",
+    "env": {
+        "commonjs": true,
+        "es6": true,
+        "node": true,
+        "browser": false
+    },
+    "globals": {
+        "strapi": "readonly"
+    },
+    "settings": {},
+    "rules": {
+        "eslint/no-empty": "deny",
+        "eslint/no-extra-boolean-cast": "warn",
+        "eslint/use-isnan": "deny",
+        "eslint/valid-typeof": "deny",
+        "eslint/no-console": "deny",
+        "eslint/no-eq-null": "warn",
+        "eslint/no-var": "warn",
+        "eslint/eqeqeq": "warn",
+        "eslint/no-else-return": "warn",
+        "eslint/no-magic-numbers": "warn",
+        "oxc/no-accumulating-spread": "deny",
+        "no-console": "off",
+        "no-magic-numbers": ["error", {
+            "ignore": [0, 1, 404, 403],
+            "ignoreArrayIndexes": true
+        }]
+    }
+}

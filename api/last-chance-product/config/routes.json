@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/last-chance-products",
+      "handler": "last-chance-product.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/last-chance-products/count",
+      "handler": "last-chance-product.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/last-chance-products/:id",
+      "handler": "last-chance-product.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/last-chance-products",
+      "handler": "last-chance-product.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/last-chance-products/:id",
+      "handler": "last-chance-product.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/last-chance-products/:id",
+      "handler": "last-chance-product.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Resumen de proyecto de cocina</title>
+    </head>
+    <body style="font-family: Arial, sans-serif; color: #1f2937">
+        <h1 style="margin-bottom: 8px">Resumen de tu proyecto de cocina</h1>
+        <p>Hola {{CustomerName}}, recibimos tu solicitud.</p>
+        <p>
+            <strong>Proyecto:</strong> {{ProjectName}}<br />
+            <strong>Estado:</strong> {{ProjectStatus}}<br />
+            <strong>Fecha:</strong> {{ProjectDate}}<br />
+            <strong>Dimensiones:</strong> {{SpaceDimensions}}
+        </p>
+
+        <h2>Secciones seleccionadas</h2>
+        <p>{{SelectedSections}}</p>
+
+        <h2>Resumen</h2>
+        {{#each SummarySections}}
+        <div style="margin-bottom: 16px">
+            <h3 style="margin-bottom: 6px">{{title}}</h3>
+            <ul>
+                {{#each bullets}}
+                <li>{{this}}</li>
+                {{/each}}
+            </ul>
+        </div>
+        {{/each}}
+
+        {{#if Totals.length}}
+        <h2>Totales</h2>
+        <ul>
+            {{#each Totals}}
+            <li><strong>{{label}}:</strong> {{value}}</li>
+            {{/each}}
+        </ul>
+        {{/if}}
+
+        <p><strong>Notas:</strong> {{Notes}}</p>
+
+        {{#if InvoiceUrl}}
+        <p>
+            Puedes descargar el PDF de resumen aquí:
+            <a href="{{InvoiceUrl}}">{{InvoiceUrl}}</a>
+        </p>
+        {{/if}}
+    </body>
+</html>

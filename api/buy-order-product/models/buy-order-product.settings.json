@@ -1,0 +1,26 @@
+{
+  "kind": "collectionType",
+  "collectionName": "buy_order_products",
+  "info": {
+    "name": "Buy Order Product"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "count": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "product": {
+      "model": "product"
+    },
+    "buyOrder": {
+      "model": "buy-order",
+      "via": "products"
+    }
+  }
+}

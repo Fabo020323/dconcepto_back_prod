@@ -1,0 +1,44 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/kitchen-appointments",
+      "handler": "kitchen-appointment.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/kitchen-appointments/pending",
+      "handler": "kitchen-appointment.pending",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/kitchen-appointments/availability",
+      "handler": "kitchen-appointment.availability",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/kitchen-appointments",
+      "handler": "kitchen-appointment.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/kitchen-appointments/:id/cancel",
+      "handler": "kitchen-appointment.cancel",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

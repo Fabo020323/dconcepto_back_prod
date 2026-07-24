@@ -1,0 +1,36 @@
+name: Lint PR
+on:
+    pull_request:
+        branches:
+            - main
+
+jobs:
+    lint:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout
+              uses: actions/checkout@v4
+              with:
+                fetch-depth: 0 
+
+            - name: Set up Node.js 14
+              uses: actions/setup-node@v2
+              with:
+                  node-version: "14"
+
+            - name: Install dependencies
+              run: npm i
+
+            - name: Get commit count
+              id: commit_count
+              run: |
+                  commit_count=$(git rev-list --count HEAD ^$(git merge-base HEAD origin/main))
+                  echo "commit_count=$commit_count" >> $GITHUB_ENV
+
+            - name: Soft reset to the ${{env.commit_count}}
+              run: |
+                  git reset --soft HEAD~${{env.commit_count}}
+                  git add .
+
+            - name: Run linter
+              run: npm run lint

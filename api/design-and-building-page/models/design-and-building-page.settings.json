@@ -1,0 +1,33 @@
+{
+  "kind": "singleType",
+  "collectionName": "design_and_building_pages",
+  "info": {
+    "name": "Design and Building Page",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "heroSlides": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.hero-slide",
+      "min": 1,
+      "required": true
+    },
+    "services": {
+      "collection": "service"
+    },
+    "buildingWorks": {
+      "collection": "building-works"
+    },
+    "mainBanner": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.main-banner"
+    }
+  }
+}

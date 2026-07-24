@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_main_addresses",
+  "info": {
+    "name": "Address",
+    "icon": "allergies",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "string",
+      "required": true
+    },
+    "type": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/favorite-products",
+      "handler": "favorite-product.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/favorite-products/count",
+      "handler": "favorite-product.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/favorite-products/:id",
+      "handler": "favorite-product.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/favorite-products",
+      "handler": "favorite-product.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/favorite-products/:id",
+      "handler": "favorite-product.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/favorite-products/:id",
+      "handler": "favorite-product.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

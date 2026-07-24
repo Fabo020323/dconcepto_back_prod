@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_main_sell_with_uses",
+  "info": {
+    "name": "Sell With Us",
+    "icon": "address-book"
+  },
+  "options": {},
+  "attributes": {
+    "header": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "imageDesktop": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": ["images"],
+      "plugin": "upload",
+      "required": true
+    },
+    "imageMobile": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": ["images"],
+      "plugin": "upload",
+      "required": true
+    }
+  }
+}

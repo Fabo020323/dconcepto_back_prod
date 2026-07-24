@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/buy-order-products",
+      "handler": "buy-order-product.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/buy-order-products/count",
+      "handler": "buy-order-product.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/buy-order-products/:id",
+      "handler": "buy-order-product.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/buy-order-products",
+      "handler": "buy-order-product.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/buy-order-products/:id",
+      "handler": "buy-order-product.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/buy-order-products/:id",
+      "handler": "buy-order-product.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

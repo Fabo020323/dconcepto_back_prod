@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_main_kitchen_furniture_sections",
+  "info": {
+    "name": "Kitchen Furniture Section",
+    "icon": "archive"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "depthOptions": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.kitchen-catalog-depth-option"
+    },
+    "layoutOptions": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.kitchen-catalog-option"
+    },
+    "frontOptions": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.kitchen-front-option"
+    },
+    "lightingOptions": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.kitchen-catalog-option"
+    },
+    "extraOptionGroups": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.kitchen-catalog-extra-option-group"
+    }
+  }
+}

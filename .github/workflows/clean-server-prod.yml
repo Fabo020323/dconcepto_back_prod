@@ -1,0 +1,20 @@
+name: Clean Server Prod
+
+on:
+  workflow_dispatch:
+
+jobs:
+
+  clearn:
+    runs-on: dconceptos-prod
+
+
+    defaults:
+      run:
+        working-directory: /home/github-runner/dconceptos/backend
+
+    steps:
+      - name: Cleanup
+        run: docker rmi $(docker images -f "dangling=true" -q)
+
+     

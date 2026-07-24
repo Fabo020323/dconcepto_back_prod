@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_main_contact_infos",
+  "info": {
+    "name": "Contact Info",
+    "icon": "archive",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "address": {
+      "type": "string",
+      "required": true
+    },
+    "email": {
+      "type": "email",
+      "required": true
+    },
+    "phone": {
+      "type": "string",
+      "required": true
+    },
+    "schedule": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

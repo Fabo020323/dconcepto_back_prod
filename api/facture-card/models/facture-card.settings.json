@@ -1,0 +1,28 @@
+{
+  "kind": "collectionType",
+  "collectionName": "facture_cards",
+  "info": {
+    "name": "Facture Card"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "count": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "card": {
+      "model": "gift-card",
+      "required": true
+    },
+    "facture": {
+      "via": "cards",
+      "model": "facture",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "kind": "singleType",
+  "collectionName": "buy_success_pages",
+  "info": {
+    "name": "Buy Success Page"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "image": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": ["images"],
+      "plugin": "upload",
+      "required": true,
+      "pluginOptions": {}
+    }
+  }
+}

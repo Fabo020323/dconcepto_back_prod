@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "facture_products",
+  "info": {
+    "name": "Facture Product"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "count": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "price": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "product": {
+      "model": "product",
+      "required": true
+    },
+    "facture": {
+      "via": "products",
+      "model": "facture"
+    }
+  }
+}

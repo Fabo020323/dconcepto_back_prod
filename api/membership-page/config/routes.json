@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/membership-page",
+      "handler": "membership-page.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/membership-page",
+      "handler": "membership-page.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/membership-page",
+      "handler": "membership-page.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

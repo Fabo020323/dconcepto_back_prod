@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "request_products",
+  "info": {
+    "name": "Request Product",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "count": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "deliveryType": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "airplane",
+        "ship"
+      ],
+      "default": "airplane"
+    },
+    "price": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "product": {
+      "model": "product",
+      "required": true
+    },
+    "request": {
+      "via": "products",
+      "model": "request"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_main_kitchen_shape_catalogs",
+  "info": {
+    "name": "Kitchen Shape Catalog",
+    "icon": "layer-group"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "shapeOptions": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.kitchen-catalog-option"
+    }
+  }
+}

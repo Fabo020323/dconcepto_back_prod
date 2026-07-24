@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "grilles_bar_perfils",
+  "info": {
+    "name": "GrillesBarPerfil",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "image": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "price": {
+      "type": "decimal",
+      "min": 0,
+      "required": true
+    },
+    "grilles_components": {
+      "via": "grilles_bar_perfil",
+      "collection": "grilles-and-ironworks-components"
+    }
+  }
+}

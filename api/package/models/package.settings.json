@@ -1,0 +1,61 @@
+{
+  "kind": "collectionType",
+  "collectionName": "packages",
+  "info": {
+    "name": "Package"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "code": {
+      "type": "string"
+    },
+    "quantity": {
+      "type": "integer",
+      "default": 1,
+      "min": 1
+    },
+    "packageType": {
+      "type": "enumeration",
+      "enum": [
+        "custom",
+        "product"
+      ],
+      "default": "custom"
+    },
+    "packageLength": {
+      "type": "decimal",
+      "columnType": "decimal(20,6)"
+    },
+    "width": {
+      "type": "decimal",
+      "columnType": "decimal(20,6)"
+    },
+    "depth": {
+      "type": "decimal",
+      "columnType": "decimal(20,6)"
+    },
+    "weight": {
+      "type": "decimal",
+      "columnType": "decimal(20,6)"
+    },
+    "volume": {
+      "type": "decimal",
+      "columnType": "decimal(20,6)"
+    },
+    "codeId": {
+      "type": "uid",
+      "targetField": "code"
+    },
+    "product": {
+      "via": "packages",
+      "model": "product"
+    },
+    "sourceProduct": {
+      "model": "product"
+    }
+  }
+}

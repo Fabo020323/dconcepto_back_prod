@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "other_product_dimensions",
+  "info": {
+    "name": "Other Product Dimension"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "value": {
+      "type": "decimal"
+    },
+    "product": {
+      "via": "other_product_dimensions",
+      "model": "product"
+    }
+  }
+}

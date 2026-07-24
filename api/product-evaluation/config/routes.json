@@ -1,0 +1,60 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/product-evaluations",
+      "handler": "product-evaluation.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/evaluations-of-product/:id",
+      "handler": "product-evaluation.findEvaluationsOfProduct",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/product-evaluations/count",
+      "handler": "product-evaluation.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/product-evaluations/:id",
+      "handler": "product-evaluation.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/product-evaluations",
+      "handler": "product-evaluation.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/product-evaluations/:id",
+      "handler": "product-evaluation.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/product-evaluations/:id",
+      "handler": "product-evaluation.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

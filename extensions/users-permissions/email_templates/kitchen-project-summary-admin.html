@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Nuevo proyecto de cocina</title>
+    </head>
+    <body style="font-family: Arial, sans-serif; color: #1f2937">
+        <h1 style="margin-bottom: 8px">Nuevo proyecto de cocina recibido</h1>
+        <p>
+            <strong>Cliente:</strong> {{CustomerName}}<br />
+            <strong>Email:</strong> {{CustomerEmail}}<br />
+            <strong>Teléfono:</strong> {{CustomerPhone}}
+        </p>
+        <p>
+            <strong>Proyecto:</strong> {{ProjectName}}<br />
+            <strong>ID:</strong> {{ProjectId}}<br />
+            <strong>Estado:</strong> {{ProjectStatus}}<br />
+            <strong>Fecha:</strong> {{ProjectDate}}<br />
+            <strong>Dimensiones:</strong> {{SpaceDimensions}}
+        </p>
+
+        <h2>Secciones seleccionadas</h2>
+        <p>{{SelectedSections}}</p>
+
+        <h2>Resumen congelado</h2>
+        {{#each SummarySections}}
+        <div style="margin-bottom: 16px">
+            <h3 style="margin-bottom: 6px">{{title}}</h3>
+            <ul>
+                {{#each bullets}}
+                <li>{{this}}</li>
+                {{/each}}
+            </ul>
+        </div>
+        {{/each}}
+
+        {{#if Totals.length}}
+        <h2>Totales</h2>
+        <ul>
+            {{#each Totals}}
+            <li><strong>{{label}}:</strong> {{value}}</li>
+            {{/each}}
+        </ul>
+        {{/if}}
+
+        <p><strong>Notas:</strong> {{Notes}}</p>
+
+        {{#if InvoiceUrl}}
+        <p>
+            PDF adjunto en CMS:
+            <a href="{{InvoiceUrl}}">{{InvoiceUrl}}</a>
+        </p>
+        {{/if}}
+    </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_main_project_stages",
+  "info": {
+    "name": "ProjectStages",
+    "icon": "bezier-curve"
+  },
+  "options": {},
+  "attributes": {
+    "Stage": {
+      "type": "string"
+    }
+  }
+}

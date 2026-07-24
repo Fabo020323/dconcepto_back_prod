@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_main_social_networks",
+  "info": {
+    "name": "Social Networks",
+    "icon": "align-left"
+  },
+  "options": {},
+  "attributes": {
+    "facebook": {
+      "type": "string"
+    },
+    "instagram": {
+      "type": "string"
+    },
+    "pinterest": {
+      "type": "string"
+    }
+  }
+}

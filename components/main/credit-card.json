@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_main_credit_cards",
+  "info": {
+    "name": "Credit Card",
+    "icon": "ambulance"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "string",
+      "required": true
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": ["Visa", "MasterCard"],
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "collectionType",
+  "collectionName": "grilles_requests",
+  "info": {
+    "name": "GrillesRequest",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "grilles_project": {
+      "unique": true,
+      "model": "grilles-and-ironworks-project"
+    },
+    "price": {
+      "type": "decimal",
+      "min": 0
+    },
+    "total": {
+      "type": "decimal",
+      "min": 0
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": [
+        "received",
+        "under_review",
+        "processed",
+        "delivered",
+        "paid",
+        "awaiting_payment",
+        "assembled"
+      ],
+      "default": "awaiting_payment",
+      "required": false
+    },
+    "Facturas": {
+      "collection": "file",
+      "via": "related",
+      "allowedTypes": [
+        "files"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    }
+  }
+}

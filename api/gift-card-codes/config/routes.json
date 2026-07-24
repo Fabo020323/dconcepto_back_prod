@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/gift-card-codes",
+      "handler": "gift-card-codes.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/gift-card-codes/count",
+      "handler": "gift-card-codes.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/gift-card-codes/:id",
+      "handler": "gift-card-codes.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/gift-card-codes",
+      "handler": "gift-card-codes.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/gift-card-codes/:id",
+      "handler": "gift-card-codes.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/gift-card-codes/:id",
+      "handler": "gift-card-codes.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

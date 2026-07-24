@@ -1,0 +1,25 @@
+{
+  "kind": "collectionType",
+  "collectionName": "grilles_and_ironworks_projects",
+  "info": {
+    "name": "GrillesProject",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "user": {
+      "via": "grilles_projects",
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "grilles_project_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.summary-item"
+    }
+  }
+}

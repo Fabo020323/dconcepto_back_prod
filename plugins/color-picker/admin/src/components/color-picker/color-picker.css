@@ -1,0 +1,42 @@
+.color-picker {
+  position: relative;
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-columns: auto auto 1fr;
+  gap: 10px;
+  align-items: center;
+}
+
+.color-picker .label {
+  font-weight: 500;
+  font-size: 1.3rem;
+  color: #333740;
+  margin: 0;
+}
+
+.color-picker .open-picker-button {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: none;
+  outline: none;
+}
+
+.color-picker .close-picker-button {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  border: none;
+  outline: none;
+  z-index: 10;
+}
+
+.color-picker .picker {
+  position: absolute;
+  top: 0;
+  left: 25px;
+  z-index: 10;
+}

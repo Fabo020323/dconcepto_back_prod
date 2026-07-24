@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_main_composing_codes",
+  "info": {
+    "name": "Composing Code",
+    "icon": "align-justify"
+  },
+  "options": {},
+  "attributes": {
+    "product": {
+      "model": "product",
+      "required": true
+    },
+    "count": {
+      "type": "integer",
+      "required": true
+    }
+  }
+}

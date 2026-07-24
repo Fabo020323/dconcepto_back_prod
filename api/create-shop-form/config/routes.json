@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/create-shop-forms",
+      "handler": "create-shop-form.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/create-shop-forms/count",
+      "handler": "create-shop-form.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/create-shop-forms/:id",
+      "handler": "create-shop-form.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/create-shop-forms",
+      "handler": "create-shop-form.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/create-shop-forms/:id",
+      "handler": "create-shop-form.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/create-shop-forms/:id",
+      "handler": "create-shop-form.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

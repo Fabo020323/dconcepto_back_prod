@@ -1,0 +1,23 @@
+{
+  "kind": "collectionType",
+  "collectionName": "shop_types",
+  "info": {
+    "name": "Shop Type"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "shops": {
+      "via": "type",
+      "collection": "shop"
+    }
+  }
+}

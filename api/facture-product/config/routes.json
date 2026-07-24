@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/facture-products",
+      "handler": "facture-product.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/facture-products/count",
+      "handler": "facture-product.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/facture-products/:id",
+      "handler": "facture-product.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/facture-products",
+      "handler": "facture-product.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/facture-products/:id",
+      "handler": "facture-product.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/facture-products/:id",
+      "handler": "facture-product.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

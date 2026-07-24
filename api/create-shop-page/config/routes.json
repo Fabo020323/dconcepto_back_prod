@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/create-shop-page",
+      "handler": "create-shop-page.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/create-shop-page",
+      "handler": "create-shop-page.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/create-shop-page",
+      "handler": "create-shop-page.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

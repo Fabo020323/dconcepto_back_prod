@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_main_kitchen_catalog_depth_options",
+  "info": {
+    "name": "Kitchen Catalog Depth Option",
+    "icon": "ruler"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "integer",
+      "required": true,
+      "min": 0
+    }
+  }
+}

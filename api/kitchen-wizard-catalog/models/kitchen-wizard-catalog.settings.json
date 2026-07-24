@@ -1,0 +1,39 @@
+{
+  "kind": "singleType",
+  "collectionName": "kitchen_wizard_catalog",
+  "info": {
+    "name": "Kitchen Wizard Catalog"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "furniture_catalog": {
+      "type": "component",
+      "repeatable": false,
+      "component": "main.kitchen-furniture-catalog"
+    },
+    "appliance_catalog": {
+      "type": "component",
+      "repeatable": false,
+      "component": "main.kitchen-appliance-catalog"
+    },
+    "countertop_catalog": {
+      "type": "component",
+      "repeatable": false,
+      "component": "main.kitchen-countertop-catalog"
+    },
+    "shape_catalog": {
+      "type": "component",
+      "repeatable": false,
+      "component": "main.kitchen-shape-catalog"
+    },
+    "sink_catalog": {
+      "type": "component",
+      "repeatable": false,
+      "component": "main.kitchen-sink-catalog"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "name": "conceptos-cms",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "strapi develop",
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "build": "strapi build",
+    "strapi": "strapi",
+    "inspect": "node --inspect=127.0.0.1:9200 ./node_modules/strapi/bin/strapi.js start",
+    "commit": "git cz",
+    "lint": "lint-staged",
+    "fix": "oxlint -c .oxlintrc.json --fix --fix-suggestions && prettier **/*.js -w"
+  },
+  "dependencies": {
+    "@ckeditor/ckeditor5-build-classic": "^28.0.0",
+    "@ckeditor/ckeditor5-react": "^3.0.2",
+    "cross-env": "^7.0.3",
+    "handlebars": "^4.7.8",
+    "knex": "<0.20.0",
+    "luxon": "^3.5.0",
+    "mysql": "^2.18.1",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.15",
+    "pg": "8.7.3",
+    "pg-connection-string": "^2.4.0",
+    "react-color": "^2.19.3",
+    "rgb-hex": "^4.0.0",
+    "sharp": "0.28.3",
+    "slugify": "^1.6.5",
+    "sqlite3": "latest",
+    "strapi": "^3.6.11",
+    "strapi-admin": "3.6.9",
+    "strapi-connector-bookshelf": "3.6.9",
+    "strapi-plugin-ckeditor5": "1.14.0",
+    "strapi-plugin-content-manager": "3.6.9",
+    "strapi-plugin-content-type-builder": "3.6.9",
+    "strapi-plugin-email": "3.6.9",
+    "strapi-plugin-upload": "3.6.9",
+    "strapi-plugin-users-permissions": "3.6.9",
+    "strapi-provider-email-mailgun": "^3.6.10",
+    "strapi-provider-email-nodemailer": "^3.6.11",
+    "strapi-provider-upload-cloudinary": "^3.6.9",
+    "strapi-utils": "3.6.9",
+    "stripe": "^8.132.0",
+    "web-push": "^3.4.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "cz-conventional-changelog": "^3.3.0",
+    "husky": "^8.0.3",
+    "lint-staged": "^13.2.3",
+    "oxlint": "^0.10.3",
+    "prettier": "^3.3.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "strapi": {
+    "uuid": "31c5f836-ed86-402f-89fa-c55504bd6a1c"
+  },
+  "engines": {
+    "node": "14.x",
+    "npm": ">=6.0.0"
+  },
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-conventional-changelog"
+    }
+  }
+}

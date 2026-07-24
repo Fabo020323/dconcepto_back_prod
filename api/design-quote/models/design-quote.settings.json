@@ -1,0 +1,74 @@
+{
+  "kind": "collectionType",
+  "collectionName": "design_quotes",
+  "info": {
+    "name": "DesignQuote",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "Topic": {
+      "type": "string"
+    },
+    "Place": {
+      "type": "string"
+    },
+    "LocalsCount": {
+      "type": "string"
+    },
+    "Spaces": {
+      "type": "string"
+    },
+    "Location": {
+      "type": "string"
+    },
+    "ArchitecturalStyle": {
+      "type": "string"
+    },
+    "SpecialtysToHire": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.specialty"
+    },
+    "ProjectStages": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.project-stages"
+    },
+    "Price": {
+      "type": "decimal"
+    },
+    "user": {
+      "via": "design_quotes",
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "Facturas": {
+      "collection": "file",
+      "via": "related",
+      "allowedTypes": [
+        "files"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": [
+        "received",
+        "under_review",
+        "processed",
+        "delivered",
+        "paid",
+        "awaiting_payment",
+        "assembled"
+      ],
+      "default": "awaiting_payment"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_main_simple_infos",
+  "info": {
+    "name": "Simple Info",
+    "icon": "air-freshener"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

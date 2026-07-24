@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/buy-page",
+      "handler": "buy-page.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/buy-page",
+      "handler": "buy-page.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/buy-page",
+      "handler": "buy-page.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

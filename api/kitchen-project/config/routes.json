@@ -1,0 +1,140 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/kitchen-projects/public-gallery",
+      "handler": "kitchen-project.publicGallery",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/kitchen-projects/public-gallery/:id",
+      "handler": "kitchen-project.publicGalleryById",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/kitchen-projects",
+      "handler": "kitchen-project.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/kitchen-projects/count",
+      "handler": "kitchen-project.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/kitchen-projects/:id",
+      "handler": "kitchen-project.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/kitchen-projects",
+      "handler": "kitchen-project.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/kitchen-projects/from-appointment/:appointmentId",
+      "handler": "kitchen-project.createFromAppointment",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/kitchen-projects/:id",
+      "handler": "kitchen-project.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/kitchen-projects/:id",
+      "handler": "kitchen-project.delete",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/kitchen-projects/:id/add-product",
+      "handler": "kitchen-project.addProduct",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/kitchen-projects/:id/remove-product",
+      "handler": "kitchen-project.removeProduct",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/kitchen-projects/:id/calculate-total",
+      "handler": "kitchen-project.calculateTotal",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/kitchen-projects/:id/create-request",
+      "handler": "kitchen-project.createRequest",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/kitchen-projects/:id/products-by-type",
+      "handler": "kitchen-project.getProductsByType",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/kitchen-projects/:id/products/:type",
+      "handler": "kitchen-project.getProductsBySpecificType",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/kitchen-projects/:id/send-summary",
+      "handler": "kitchen-project.sendSummary",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/kitchen-projects/:id/send-facture",
+      "handler": "kitchen-project.sendFacture",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

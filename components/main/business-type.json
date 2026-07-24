@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_main_business_types",
+  "info": {
+    "name": "Business Type",
+    "icon": "angle-double-right"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

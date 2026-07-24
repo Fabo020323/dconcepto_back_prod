@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/kitchen-pdf-categories",
+      "handler": "kitchen-pdf-category.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/kitchen-pdf-categories/count",
+      "handler": "kitchen-pdf-category.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/kitchen-pdf-categories/:id",
+      "handler": "kitchen-pdf-category.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/kitchen-pdf-categories",
+      "handler": "kitchen-pdf-category.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/kitchen-pdf-categories/:id",
+      "handler": "kitchen-pdf-category.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/kitchen-pdf-categories/:id",
+      "handler": "kitchen-pdf-category.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

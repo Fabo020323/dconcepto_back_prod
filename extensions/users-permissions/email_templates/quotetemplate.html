@@ -1,0 +1,132 @@
+  <!DOCTYPE html>
+  <html lang="es">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud de Cotización Enviada</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 20px;
+      }
+
+      .email-container {
+        background-color: #ffffff;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        max-width: 600px;
+        margin: auto;
+      }
+
+      .header {
+        text-align: center;
+        padding-bottom: 20px;
+      }
+
+      .header h1 {
+        color: #333;
+      }
+
+      .content {
+        margin-bottom: 20px;
+      }
+
+      .footer {
+        text-align: center;
+        color: #777;
+        font-size: 12px;
+      }
+
+      .details-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+      }
+
+      .details-table th,
+      .details-table td {
+        border: 1px solid #ddd;
+        padding: 8px;
+        text-align: left;
+      }
+
+      .details-table th {
+        background-color: #f4f4f4;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="email-container">
+      <div class="header">
+        <h1>Solicitud de Cotización Enviada</h1>
+      </div>
+
+      <div class="content">
+        <p>Estimado(a) Cliente,</p>
+        <p>Gracias por enviar su solicitud de cotización de proyecto. Nos complace informarle que hemos recibido su solicitud. Nos pondremos en contacto con usted tan pronto como sea aprobada o rechazada.</p>
+        <p>A continuación, encontrará los detalles de su solicitud:</p>
+
+        <table class="details-table">
+          <tr>
+            <th>Tema del Proyecto</th>
+            <td>{{Topic}}</td>
+          </tr>
+          <tr>
+            <th>Lugar</th>
+            <td>{{Place}}</td>
+          </tr>
+          <tr>
+            <th>Cantidad de Locales</th>
+            <td>{{LocalsCount}}</td>
+          </tr>
+          <tr>
+            <th>Espacios</th>
+            <td>{{Spaces}}</td>
+          </tr>
+          <tr>
+            <th>Ubicación</th>
+            <td>{{Location}}</td>
+          </tr>
+          <tr>
+            <th>Estilo Arquitectónico</th>
+            <td>{{ArchitecturalStyle}}</td>
+          </tr>
+          <tr>
+            <th>Especialidades a Contratar</th>
+            <td>
+              {{#each SpecialtysToHire}}
+              - {{this.Specialty}}<br>
+              {{/each}}
+            </td>
+          </tr>
+          <tr>
+            <th>Etapas del Proyecto</th>
+            <td>
+              {{#each ProjectStages}}
+              - {{this.Stage}}<br>
+              {{/each}}
+            </td>
+          </tr>
+          <tr>
+            <th>Precio Estimado</th>
+            <td>{{Price}}</td>
+          </tr>
+        </table>
+        <a href="{{InvoiceUrl}}" download>Factura de Diseño</a>
+        <p>Gracias por su interés en nuestros servicios. Estaremos en contacto pronto.</p>
+      </div>
+
+      <div class="footer">
+        <p>© 2024 Su Empresa. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </body>
+
+  </html>

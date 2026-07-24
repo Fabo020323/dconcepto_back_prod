@@ -1,0 +1,20 @@
+{
+  "kind": "collectionType",
+  "collectionName": "create_shop_forms",
+  "info": {
+    "name": "Create Shop Form"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "businessType": {
+      "type": "component",
+      "repeatable": true,
+      "required": true,
+      "component": "main.business-type"
+    }
+  }
+}

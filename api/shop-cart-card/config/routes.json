@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/shop-cart-cards",
+      "handler": "shop-cart-card.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/shop-cart-cards/count",
+      "handler": "shop-cart-card.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/shop-cart-cards/:id",
+      "handler": "shop-cart-card.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/shop-cart-cards",
+      "handler": "shop-cart-card.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/shop-cart-cards/:id",
+      "handler": "shop-cart-card.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/shop-cart-cards/:id",
+      "handler": "shop-cart-card.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "kind": "collectionType",
+  "collectionName": "factures",
+  "info": {
+    "name": "Facture",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "date": {
+      "type": "date",
+      "required": true
+    },
+    "membershipDiscount": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "bagsExtra": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "logisticExtra": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "securityExtra": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "transportExtra": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "taxesExtra": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "subtotal": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "finalPrice": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "commercial": {
+      "via": "factures",
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "products": {
+      "collection": "facture-product",
+      "via": "facture"
+    },
+    "cards": {
+      "collection": "facture-card",
+      "via": "facture"
+    },
+    "prefacture": {
+      "via": "factures",
+      "model": "prefacture"
+    }
+  }
+}

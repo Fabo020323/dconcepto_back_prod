@@ -1,0 +1,76 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/shop-cart-products",
+      "handler": "shop-cart-product.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/shop-cart-products/count",
+      "handler": "shop-cart-product.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/shop-cart-products/:id",
+      "handler": "shop-cart-product.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/shop-cart-products",
+      "handler": "shop-cart-product.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/shop-cart-products/add-all",
+      "handler": "shop-cart-product.addAll",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/shop-cart-products/add-list-products",
+      "handler": "shop-cart-product.addListProducts",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/shop-cart-products/replace-with-products",
+      "handler": "shop-cart-product.replaceWithProducts",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/shop-cart-products/:id",
+      "handler": "shop-cart-product.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/shop-cart-products/:id",
+      "handler": "shop-cart-product.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

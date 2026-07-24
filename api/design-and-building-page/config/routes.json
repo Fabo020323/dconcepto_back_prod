@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/design-and-building-page",
+      "handler": "design-and-building-page.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/design-and-building-page",
+      "handler": "design-and-building-page.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/design-and-building-page",
+      "handler": "design-and-building-page.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

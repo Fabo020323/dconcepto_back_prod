@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "kitchen_pdf_categories",
+  "info": {
+    "name": "Kitchen PDF Category",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "sortOrder": {
+      "type": "integer",
+      "default": 0,
+      "min": 0
+    },
+    "categories": {
+      "collection": "product-category",
+      "via": "kitchenPdfCategories",
+      "dominant": true
+    }
+  }
+}

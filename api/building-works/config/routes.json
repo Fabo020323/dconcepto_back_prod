@@ -1,0 +1,60 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/building-works",
+      "handler": "building-works.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/building-works/count",
+      "handler": "building-works.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/building-works/:id",
+      "handler": "building-works.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/building-works/find-by-slug/:slug",
+      "handler": "building-works.findBySlug",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/building-works",
+      "handler": "building-works.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/building-works/:id",
+      "handler": "building-works.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/building-works/:id",
+      "handler": "building-works.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/prefacture-products",
+      "handler": "prefacture-product.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/prefacture-products/count",
+      "handler": "prefacture-product.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/prefacture-products/:id",
+      "handler": "prefacture-product.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/prefacture-products",
+      "handler": "prefacture-product.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/prefacture-products/:id",
+      "handler": "prefacture-product.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/prefacture-products/:id",
+      "handler": "prefacture-product.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

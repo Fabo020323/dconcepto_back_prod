@@ -1,0 +1,304 @@
+{
+  "kind": "collectionType",
+  "collectionName": "products",
+  "info": {
+    "name": "Product",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "code": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "name": {
+      "type": "text",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "item": {
+      "type": "text",
+      "required": true
+    },
+    "mainImage": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": true,
+      "pluginOptions": {}
+    },
+    "images": {
+      "collection": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": true,
+      "pluginOptions": {}
+    },
+    "inStoreCount": {
+      "type": "integer",
+      "required": true,
+      "min": 0
+    },
+    "priority": {
+      "type": "integer",
+      "required": true,
+      "min": 0
+    },
+    "weight": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "externalPrice": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "shippingLimit": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "numberOfPackages": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "widthLeft": {
+      "type": "decimal",
+      "min": 0
+    },
+    "widthRight": {
+      "type": "decimal",
+      "min": 0
+    },
+    "width": {
+      "type": "decimal",
+      "min": 0
+    },
+    "heightMin": {
+      "type": "decimal",
+      "min": 0
+    },
+    "heightMax": {
+      "type": "decimal",
+      "min": 0
+    },
+    "height": {
+      "type": "decimal",
+      "min": 0
+    },
+    "deepMin": {
+      "type": "decimal",
+      "min": 0
+    },
+    "deepMax": {
+      "type": "decimal",
+      "min": 0
+    },
+    "deep": {
+      "type": "decimal",
+      "min": 0
+    },
+    "long": {
+      "type": "decimal",
+      "min": 0
+    },
+    "diameter": {
+      "type": "decimal",
+      "min": 0
+    },
+    "maxLoad": {
+      "type": "decimal",
+      "min": 0
+    },
+    "area": {
+      "type": "decimal",
+      "min": 0
+    },
+    "thickness": {
+      "type": "decimal",
+      "min": 0
+    },
+    "volume": {
+      "type": "decimal",
+      "min": 0
+    },
+    "surfaceDensity": {
+      "type": "decimal",
+      "min": 0
+    },
+    "comboProducts": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.combo-product"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "code",
+      "required": true
+    },
+    "composingCodes": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.composing-code"
+    },
+    "metaNames": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.meta-name"
+    },
+    "metaDescription": {
+      "type": "text"
+    },
+    "stances": {
+      "collection": "product-category",
+      "via": "productsInStance",
+      "dominant": true
+    },
+    "colors": {
+      "collection": "product-color",
+      "via": "products",
+      "dominant": true
+    },
+    "materials": {
+      "collection": "product-material",
+      "via": "products",
+      "dominant": true
+    },
+    "offers": {
+      "collection": "offer",
+      "via": "products",
+      "dominant": true
+    },
+    "evaluations": {
+      "via": "product",
+      "collection": "product-evaluation"
+    },
+    "buildingWorks": {
+      "via": "products",
+      "collection": "building-works"
+    },
+    "similars": {
+      "collection": "product"
+    },
+    "shop": {
+      "model": "shop"
+    },
+    "lastChanceProduct": {
+      "via": "product",
+      "model": "last-chance-product"
+    },
+    "deliveryTime": {
+      "type": "enumeration",
+      "enum": [
+        "delivery_undefined",
+        "delivery_24_hours",
+        "delivery_2_days",
+        "delivery_3_days",
+        "delivery_4_days",
+        "delivery_5_days",
+        "delivery_6_days",
+        "delivery_1_week",
+        "delivery_2_weeks",
+        "delivery_3_weeks",
+        "delivery_1_month",
+        "delivery_2_months",
+        "delivery_3_months"
+      ]
+    },
+    "other_product_dimensions": {
+      "via": "product",
+      "collection": "other-product-dimension"
+    },
+    "packages": {
+      "via": "product",
+      "collection": "package"
+    },
+    "warranty": {
+      "via": "product",
+      "model": "warranty"
+    },
+    "other_general_product_informations": {
+      "via": "product",
+      "collection": "other-general-product-information"
+    },
+    "brand": {
+      "via": "products",
+      "model": "brand"
+    },
+    "InstructionsFiles": {
+      "collection": "file",
+      "via": "related",
+      "allowedTypes": [
+        "files"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "isRecent": {
+      "type": "boolean",
+      "default": false
+    },
+    "active": {
+      "type": "boolean",
+      "default": true
+    },
+    "productType": {
+      "type": "enumeration",
+      "enum": [
+        "regular",
+        "offer",
+        "new",
+        "membership"
+      ],
+      "default": "regular"
+    },
+    "frontType": {
+      "type": "string"
+    },
+    "returnConditions": {
+      "type": "json",
+      "default": []
+    },
+    "salesCount": {
+      "type": "biginteger",
+      "default": "0",
+      "min": "0",
+      "required": false
+    },
+    "assembleTaxe": {
+      "type": "float",
+      "min": 0,
+      "default": 0
+    },
+    "withAssemble": {
+      "type": "boolean",
+      "default": false
+    },
+    "classifications": {
+      "collection": "product-category",
+      "via": "productsInClassifications",
+      "dominant": true
+    },
+    "motorizable": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

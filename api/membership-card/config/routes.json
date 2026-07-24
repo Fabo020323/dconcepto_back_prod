@@ -1,0 +1,68 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/membership-cards",
+      "handler": "membership-card.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/membership-cards/count",
+      "handler": "membership-card.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/membership-cards/:id",
+      "handler": "membership-card.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/membership-cards",
+      "handler": "membership-card.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/membership-cards/:id",
+      "handler": "membership-card.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/membership-cards/:id",
+      "handler": "membership-card.delete",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/membership-cards/:id/business-data",
+      "handler": "membership-card.updateBusinessData",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/membership-cards/:id/business-data",
+      "handler": "membership-card.getBusinessData",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

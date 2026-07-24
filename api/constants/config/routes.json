@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/constants",
+      "handler": "constants.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/constants",
+      "handler": "constants.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/constants",
+      "handler": "constants.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

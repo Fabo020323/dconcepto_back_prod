@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_main_kitchen_countertop_catalogs",
+  "info": {
+    "name": "Kitchen Countertop Catalog",
+    "icon": "table"
+  },
+  "options": {},
+  "attributes": {
+    "materials": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.kitchen-catalog-option"
+    },
+    "optionsByMaterial": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.kitchen-countertop-material-options"
+    }
+  }
+}

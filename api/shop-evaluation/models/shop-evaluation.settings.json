@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "shop_evaluations",
+  "info": {
+    "name": "Shop Evaluation",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "generalEvaluation": {
+      "type": "decimal",
+      "required": true
+    },
+    "comment": {
+      "type": "text"
+    },
+    "user": {
+      "via": "shopEvaluations",
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "shop": {
+      "via": "evaluations",
+      "model": "shop"
+    }
+  }
+}

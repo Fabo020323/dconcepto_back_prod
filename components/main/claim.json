@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_main_claims",
+  "info": {
+    "name": "Claim",
+    "icon": "circle",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "module": {
+      "type": "string",
+      "required": true
+    },
+    "actions": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.permission-action"
+    }
+  }
+}

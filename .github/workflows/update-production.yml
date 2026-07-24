@@ -1,0 +1,20 @@
+name: Update Production
+on:
+  workflow_dispatch:
+jobs:
+  base:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Checkout production
+        run: git checkout production
+
+      - name: Update from main
+        run: git reset --hard origin/main
+
+      - name: Push to production
+        run: git push

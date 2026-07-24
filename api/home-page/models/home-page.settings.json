@@ -1,0 +1,91 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_pages",
+  "info": {
+    "name": "Home Page",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "heroSlides": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.hero-slide",
+      "min": 1,
+      "required": true
+    },
+    "welcomeText": {
+      "type": "text",
+      "required": true
+    },
+    "welcomeImage": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": true,
+      "pluginOptions": {}
+    },
+    "buildingDesignText": {
+      "type": "text",
+      "required": true
+    },
+    "buildingDesignImage": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": true,
+      "pluginOptions": {}
+    },
+    "restaurantText": {
+      "type": "text",
+      "required": true
+    },
+    "restaurantImage": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": true,
+      "pluginOptions": {}
+    },
+    "restaurantAddress": {
+      "type": "string",
+      "required": true
+    },
+    "restaurantSchedule": {
+      "type": "string"
+    },
+    "banners": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.home-banner"
+    },
+    "services": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.services"
+    },
+    "sections": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.sections"
+    },
+    "newFeatures": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.new-features"
+    }
+  }
+}

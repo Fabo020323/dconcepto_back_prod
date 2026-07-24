@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/shop-evaluations",
+      "handler": "shop-evaluation.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/shop-evaluations/count",
+      "handler": "shop-evaluation.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/shop-evaluations/:id",
+      "handler": "shop-evaluation.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/shop-evaluations",
+      "handler": "shop-evaluation.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/shop-evaluations/:id",
+      "handler": "shop-evaluation.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/shop-evaluations/:id",
+      "handler": "shop-evaluation.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

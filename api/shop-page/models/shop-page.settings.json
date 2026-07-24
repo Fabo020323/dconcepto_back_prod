@@ -1,0 +1,26 @@
+{
+  "kind": "singleType",
+  "collectionName": "shop_pages",
+  "info": {
+    "name": "Shop Page",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "heroSlides": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.hero-slide",
+      "required": true
+    },
+    "mainBanner": {
+      "type": "component",
+      "repeatable": false,
+      "component": "main.main-banner"
+    }
+  }
+}

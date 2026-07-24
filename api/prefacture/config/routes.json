@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/prefactures",
+      "handler": "prefacture.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/prefactures/count",
+      "handler": "prefacture.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/prefactures/:id",
+      "handler": "prefacture.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/prefactures",
+      "handler": "prefacture.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/prefactures/:id",
+      "handler": "prefacture.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/prefactures/:id",
+      "handler": "prefacture.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

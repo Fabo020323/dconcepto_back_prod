@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_main_more_informations",
+  "info": {
+    "name": "moreInformation",
+    "icon": "info"
+  },
+  "options": {},
+  "attributes": {
+    "nombre": {
+      "type": "string"
+    },
+    "valor": {
+      "type": "string"
+    },
+    "descripcion": {
+      "type": "text"
+    }
+  }
+}

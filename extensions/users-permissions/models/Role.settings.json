@@ -1,0 +1,45 @@
+{
+  "kind": "collectionType",
+  "collectionName": "users-permissions_role",
+  "info": {
+    "name": "role",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {
+    "content-manager": {
+      "visible": true
+    }
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "minLength": 3,
+      "required": true
+    },
+    "description": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "unique": true
+    },
+    "permissions": {
+      "via": "role",
+      "plugin": "users-permissions",
+      "collection": "permission"
+    },
+    "users": {
+      "via": "role",
+      "plugin": "users-permissions",
+      "collection": "user"
+    },
+    "claims": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.claim"
+    }
+  }
+}

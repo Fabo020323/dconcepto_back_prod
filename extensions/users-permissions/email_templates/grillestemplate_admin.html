@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva Solicitud de Rejas Recibida</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 20px;
+      }
+      .email-container {
+        background-color: #ffffff;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        max-width: 600px;
+        margin: auto;
+      }
+      .header {
+        text-align: center;
+        padding-bottom: 20px;
+      }
+      .header h1 {
+        color: #333;
+      }
+      .content {
+        margin-bottom: 20px;
+      }
+      .footer {
+        text-align: center;
+        color: #777;
+        font-size: 12px;
+      }
+      .details-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+      }
+      .details-table th,
+      .details-table td {
+        border: 1px solid #ddd;
+        padding: 8px;
+        text-align: left;
+      }
+      .details-table th {
+        background-color: #f4f4f4;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="email-container">
+      <div class="header">
+        <h1>Nueva Solicitud de Rejas Recibida</h1>
+      </div>
+      <div class="content">
+        <p>Estimado equipo de administración,</p>
+        <p>Se ha recibido una nueva solicitud de rejas a través del sitio web. A continuación se detallan los datos del cliente y de la solicitud:</p>
+        <h3>Datos del Cliente</h3>
+        <table class="details-table">
+          <tr>
+            <th>Nombre</th>
+            <td>{{CustomerName}}</td>
+          </tr>
+          <tr>
+            <th>Correo electrónico</th>
+            <td>{{CustomerEmail}}</td>
+          </tr>
+          <tr>
+            <th>Teléfono</th>
+            <td>{{CustomerPhone}}</td>
+          </tr>
+        </table>
+        <h3>Detalles de la Solicitud</h3>
+        <table class="details-table">
+          <tr>
+            <th>Tipo de Reja</th>
+            <td>{{GrilleType}}</td>
+          </tr>
+          <tr>
+            <th>Dimensiones</th>
+            <td>{{Dimensions}}</td>
+          </tr>
+          <tr>
+            <th>Material</th>
+            <td>{{Material}}</td>
+          </tr>
+          <tr>
+            <th>Color</th>
+            <td>{{Color}}</td>
+          </tr>
+          <tr>
+            <th>Ubicación</th>
+            <td>{{Location}}</td>
+          </tr>
+          <tr>
+            <th>Observaciones</th>
+            <td>{{Observations}}</td>
+          </tr>
+        </table>
+        <a href="{{InvoiceUrl}}" download>Factura de Rejas</a>
+        <p>Por favor, revise la solicitud y proceda según corresponda.</p>
+      </div>
+      <div class="footer">
+        <p>© 2024 Su Empresa. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </body>
+</html>

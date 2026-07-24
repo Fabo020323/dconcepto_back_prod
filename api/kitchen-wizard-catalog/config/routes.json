@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/kitchen-wizard-catalog",
+      "handler": "kitchen-wizard-catalog.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/kitchen-wizard-catalog",
+      "handler": "kitchen-wizard-catalog.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/kitchen-wizard-catalog",
+      "handler": "kitchen-wizard-catalog.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

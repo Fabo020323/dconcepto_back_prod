@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "favorite_products",
+  "info": {
+    "name": "Favorite Product"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "product": {
+      "model": "product",
+      "required": true
+    },
+    "count": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "user": {
+      "via": "favoriteProducts",
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "lists": {
+      "via": "items",
+      "collection": "products-list"
+    }
+  }
+}

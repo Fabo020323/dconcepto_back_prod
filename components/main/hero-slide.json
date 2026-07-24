@@ -1,0 +1,106 @@
+{
+  "collectionName": "components_main_hero_slides",
+  "info": {
+    "name": "Hero Slide",
+    "icon": "ad",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "imageMobile": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": ["images", "videos"],
+      "plugin": "upload",
+      "required": true
+    },
+    "imageDesktop": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": ["images", "videos"],
+      "plugin": "upload",
+      "required": true
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "horizontalAlign": {
+      "type": "enumeration",
+      "enum": ["start", "center", "end"],
+      "default": "start"
+    },
+    "verticalAlign": {
+      "type": "enumeration",
+      "enum": ["start", "center", "end"],
+      "default": "start"
+    },
+    "paddingTop": {
+      "type": "integer",
+      "min": 0
+    },
+    "paddingRight": {
+      "type": "integer",
+      "min": 0
+    },
+    "paddingBottom": {
+      "type": "integer",
+      "min": 0
+    },
+    "paddingLeft": {
+      "type": "integer",
+      "min": 0
+    },
+    "gap": {
+      "type": "integer",
+      "min": 0
+    },
+    "titleTextColor": {
+      "type": "color-picker",
+      "columnType": "text"
+    },
+    "titleBackgroundColor": {
+      "type": "color-picker",
+      "columnType": "text"
+    },
+    "titlePadding": {
+      "type": "integer",
+      "min": 0
+    },
+    "titleFontSize": {
+      "type": "decimal",
+      "min": 0
+    },
+    "titleBorderRadius": {
+      "type": "integer",
+      "min": 0
+    },
+    "descriptionTextColor": {
+      "type": "color-picker",
+      "columnType": "text"
+    },
+    "descriptionBackgroundColor": {
+      "type": "color-picker",
+      "columnType": "text"
+    },
+    "descriptionPadding": {
+      "type": "integer",
+      "min": 0
+    },
+    "descriptionFontSize": {
+      "type": "decimal",
+      "min": 0
+    },
+    "descriptionBorderRadius": {
+      "type": "integer",
+      "min": 0
+    },
+    "icons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "main.icon"
+    }
+  }
+}

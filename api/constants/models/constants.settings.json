@@ -1,0 +1,43 @@
+{
+  "kind": "singleType",
+  "collectionName": "constants",
+  "info": {
+    "name": "Constants"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "recentDays": {
+      "type": "integer",
+      "min": 0
+    },
+    "activeMembership": {
+      "model": "membership"
+    },
+    "kitchenCategory": {
+      "model": "product-category"
+    },
+    "kitchenLightingCategory": {
+      "model": "product-category"
+    },
+    "kitchenAppliancesCategory": {
+      "model": "product-category"
+    },
+    "kitchenCountertopsCategory": {
+      "model": "product-category"
+    },
+    "kitchenFaucetsAndSinksCategory": {
+      "model": "product-category"
+    },
+    "kitchenInteriorOrderCategory": {
+      "model": "product-category"
+    },
+    "designerRole": {
+      "plugin": "users-permissions",
+      "model": "role"
+    }
+  }
+}

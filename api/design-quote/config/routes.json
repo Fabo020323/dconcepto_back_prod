@@ -1,0 +1,68 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/design-quotes",
+      "handler": "design-quote.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/design-quotes/count",
+      "handler": "design-quote.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/design-quotes/:id",
+      "handler": "design-quote.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/design-quotes/calculate",
+      "handler": "design-quote.calculate",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/design-quotes",
+      "handler": "design-quote.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/design-quotes/send-facture/:id",
+      "handler": "design-quote.sendFacture",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/design-quotes/:id",
+      "handler": "design-quote.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/design-quotes/:id",
+      "handler": "design-quote.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}
